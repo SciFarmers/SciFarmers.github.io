@@ -8,11 +8,18 @@
   },
   {
     "field": "Energy economics",
+    "title": "Who holds scarce grid capacity? Data centres in Norway’s consumption queue",
+    "venue": "SSRN",
+    "year": 2026,
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7822539",
+    "isNew": true
+  },
+  {
+    "field": "Energy economics",
     "title": "How deadbands reprice imbalance prices in Nordic balancing markets",
     "venue": "arXiv",
     "year": 2026,
-    "url": "https://arxiv.org/abs/2612.30838",
-    "isNew": true
+    "url": "https://arxiv.org/abs/2612.30838"
   },
   {
     "field": "Energy economics",
