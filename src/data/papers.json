@@ -8,11 +8,32 @@
   },
   {
     "field": "Energy economics",
+    "title": "How deadbands reprice imbalance prices in Nordic balancing markets",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.30838",
+    "isNew": true
+  },
+  {
+    "field": "Energy economics",
+    "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.30327"
+  },
+  {
+    "field": "Energy economics",
+    "title": "Supply losses and fuel costs move different margins of Nordic zonal price gaps",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.24046"
+  },
+  {
+    "field": "Energy economics",
     "title": "Price co-movement and price information diverge across Nordic electricity zones after the energy crisis",
     "venue": "arXiv",
     "year": 2026,
-    "url": "https://arxiv.org/abs/2611.16657",
-    "isNew": true
+    "url": "https://arxiv.org/abs/2611.16657"
   },
   {
     "field": "Energy economics",
@@ -20,5 +41,12 @@
     "venue": "arXiv",
     "year": 2026,
     "url": "https://arxiv.org/abs/2610.39843"
+  },
+  {
+    "field": "Energy economics",
+    "title": "Electricity price forecasting across Norway’s five bidding zones in the post-crisis era",
+    "venue": "arXiv",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.26634"
   }
 ]
