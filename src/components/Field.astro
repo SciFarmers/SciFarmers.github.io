@@ -27,3 +27,31 @@ const variant = { row: 2, column: 30, letter: 'A' };
     ))
   }
 </div>
+
+<script>
+  // The letter under the pointer mutates to another base, and reverts when the pointer leaves.
+  const bases = ['A', 'C', 'G', 'T'];
+  const field = document.querySelector('.field')!;
+  let mutated: { cell: Element; letter: string } | undefined;
+
+  function revert() {
+    if (!mutated) return;
+    mutated.cell.textContent = mutated.letter;
+    mutated.cell.classList.remove('mutated');
+    mutated = undefined;
+  }
+
+  field.addEventListener('pointerover', (event) => {
+    const cell = (event.target as Element).closest('.furrow > span:not(.variant)');
+    if (cell && cell === mutated?.cell) return;
+    revert();
+    if (!cell) return;
+
+    const letter = cell.textContent!.trim();
+    const others = bases.filter((base) => base !== letter);
+    cell.textContent = others[Math.floor(Math.random() * others.length)];
+    cell.classList.add('mutated');
+    mutated = { cell, letter };
+  });
+  field.addEventListener('pointerleave', revert);
+</script>
