@@ -1,0 +1,29 @@
+---
+// A planted field that is also a sequence alignment: one letter differs from its column.
+const reference = 'GATTACAGCCTGAATCGTTAGCATGGCACTTACGATCCGTAAGCTGACTTGCAAC';
+const rows = 5;
+const variant = { row: 2, column: 30, letter: 'A' };
+---
+
+<div class="field" aria-hidden="true">
+  {
+    Array.from({ length: rows }, (_, row) => (
+      <div class="furrow">
+        {[...reference].map((letter, column) =>
+          row === variant.row && column === variant.column ? (
+            <span class="variant">
+              <svg viewBox="0 0 32 30">
+                <path d="M16 30V14" />
+                <path class="leaf" d="M16 18C16 11 11 7 3 7c0 7 5 11 13 11Z" />
+                <path class="leaf" d="M16 14c0-7 5-11 13-11 0 7-5 11-13 11Z" />
+              </svg>
+              {variant.letter}
+            </span>
+          ) : (
+            <span>{letter}</span>
+          ),
+        )}
+      </div>
+    ))
+  }
+</div>

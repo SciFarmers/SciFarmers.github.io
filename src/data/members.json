@@ -1,0 +1,16 @@
+[
+  { "name": "Dat Nguyen", "role": "Researcher at the University of Oslo", "links": [] },
+  {
+    "name": "Binh Le",
+    "role": "Software engineer at Stripe",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/binhle19/" },
+      { "label": "GitHub", "url": "https://github.com/lebinary" },
+      { "label": "Blog", "url": "https://www.binhleblog.com/" }
+    ]
+  },
+  { "name": "Tuyen Trung Truong", "role": "Professor of mathematics, University of Oslo", "links": [] },
+  { "name": "My Phan", "role": "Energy economist", "links": [] },
+  { "name": "Hoang Nguyen", "role": "Student at FPT University", "links": [] },
+  { "name": "Hoai Phuong Ha", "role": "Professor of computer science, UiT The Arctic University of Norway", "links": [] }
+]

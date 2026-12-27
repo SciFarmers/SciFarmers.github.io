@@ -1,0 +1,7 @@
+[
+  {
+    "name": "FunFormer",
+    "description": "Predicts regulatory activity from up to 50,000 letters of DNA. We used it to test how well regulatory signals carry over between six vertebrates, from humans to zebrafish.",
+    "url": "https://github.com/SciFarmers/funformer"
+  }
+]

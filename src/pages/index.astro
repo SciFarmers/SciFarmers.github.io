@@ -1,0 +1,205 @@
+---
+import '@fontsource-variable/bricolage-grotesque/index.css';
+import '@fontsource/be-vietnam-pro/400.css';
+import '@fontsource/be-vietnam-pro/600.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '../styles/global.css';
+import Field from '../components/Field.astro';
+import { fields, members, papers, tools } from '../data';
+
+const title = 'SciFarmers: farmers do science';
+const description =
+  'A volunteer research group that builds AI for genomics, and studies energy economics by destiny.';
+const orgUrl = 'https://github.com/SciFarmers';
+const usedFields = fields.filter((field) => papers.some((paper) => paper.field === field));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#eee9da" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={Astro.site} />
+    <link rel="canonical" href={Astro.site} />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="wrap masthead" id="top">
+      <a class="brand" href="#top">SciFarmers<img src="/favicon.png" width="20" height="20" alt="" /></a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#papers">Papers</a>
+        <a href="#farmers">Farmers</a>
+        <a href="#learn">Learn</a>
+        <a href="#join">Join</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap">
+          <h1>Farmers <mark>do science.</mark></h1>
+          <p class="lead">We grow papers and tools, mostly about DNA.</p>
+          <div class="actions">
+            <a class="button primary" href="#papers">Read our papers</a>
+            <a class="button secondary" href="#farmers">Meet the farmers</a>
+          </div>
+        </div>
+        <Field />
+      </section>
+
+      <section class="wrap row" id="story">
+        <h2>Our story</h2>
+        <div class="prose">
+          <p>
+            Most of us are farmers’ kids from the Vietnamese countryside. Today we are researchers,
+            software developers, students and marketers.
+          </p>
+          <p>
+            SciFarmers is what we do with the rest of our time. Nobody funds us, and nobody assigns
+            us work. We pick questions because we want to know the answers, and we work together
+            because we trust each other.
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap row" id="work">
+        <h2>What we work on</h2>
+        <div class="topics">
+          <div class="prose">
+            <h3>Reading DNA</h3>
+            <p>
+              Your genome differs from the reference genome at millions of positions. Most of those
+              differences do nothing. A few cause disease.
+            </p>
+            <p>
+              We build AI models that help tell them apart. Which changes alter how a cell works? In
+              which cell types? And how do they lead to disease?
+            </p>
+          </div>
+          <div class="prose">
+            <h3>Energy, by destiny</h3>
+            <p>
+              As a hobby, some of us also study electricity markets. We ask why power prices split
+              across the Nordic countries, and what that does to the people and firms who pay them.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap row" id="papers">
+        <h2>Papers</h2>
+        <div>
+          {
+            usedFields.map((field) => (
+              <div class="group">
+                <h3>{field}</h3>
+                <ul class="list">
+                  {papers
+                    .filter((paper) => paper.field === field)
+                    .map((paper) => (
+                      <li>
+                        <a class="paper" href={paper.url}>{paper.title}</a>
+                        <p class="meta">
+                          {paper.venue}, {paper.year}
+                          {paper.isNew && <span class="new">New</span>}
+                        </p>
+                      </li>
+                    ))}
+                </ul>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="wrap row" id="tools">
+        <h2>Tools</h2>
+        <div class="topics">
+          {
+            tools.map((tool) => (
+              <div class="prose">
+                <h3><a href={tool.url}>{tool.name}</a></h3>
+                <p>{tool.description}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="wrap row" id="farmers">
+        <h2>The farmers</h2>
+        <ul class="list members">
+          {
+            members.map((member) => (
+              <li>
+                <h3>{member.name}</h3>
+                <p>{member.role}</p>
+                {member.links.length > 0 && (
+                  <p class="links">
+                    {member.links.map((link) => (
+                      <a href={link.url} aria-label={`${member.name} on ${link.label}`}>
+                        {link.label}
+                      </a>
+                    ))}
+                  </p>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="wrap row" id="learn">
+        <h2>Learn with us</h2>
+        <div>
+          <p class="prose">New to the field? Start where our members start.</p>
+          <ul class="list">
+            <li>
+              <a href="https://cgbook.dattn.com/" lang="vi">Hệ gen học tính toán và Dữ liệu lớn</a>
+              <p class="meta">Our textbook, in Vietnamese</p>
+            </li>
+            <li>
+              <a href="https://ut.philkr.net/deeplearning/">Deep Learning</a> and{' '}
+              <a href="https://ut.philkr.net/advances_in_deeplearning/">Advances in Deep Learning</a>
+              <p class="meta">Courses by Philipp Krähenbühl, UT Austin</p>
+            </li>
+            <li>
+              <a href="https://wiki.dattn.com/">Our wiki</a>
+              <p class="meta">With a guide to the Saga computing cluster</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="wrap row" id="join">
+        <h2>Join us</h2>
+        <div class="prose">
+          <p>
+            We are not actively recruiting, but we like hearing from curious people. Work through
+            the material above first. Then write to us and tell us what you want to find out.
+          </p>
+          <p>Honesty is required.</p>
+          {/* Temporary target until the group has a shared contact address. */}
+          <a class="button primary" href={orgUrl}>Find us on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>SciFarmers. Unfunded and curious.</p>
+        <span class="seal" aria-hidden="true">SF</span>
+      </div>
+    </footer>
+  </body>
+</html>
