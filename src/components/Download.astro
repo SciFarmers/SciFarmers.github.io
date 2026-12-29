@@ -1,0 +1,17 @@
+---
+import type { houseTools } from '../data';
+interface Props {
+  tool: (typeof houseTools)[number];
+  docs?: boolean;
+}
+const { tool, docs } = Astro.props;
+---
+
+<div>
+  <div class="actions">
+    <a class="button primary" href={tool.file} download>Download for Mac</a>
+    {docs && <a class="button secondary" href={tool.page}>Read the documents</a>}
+    <a class="button secondary" href={tool.source}>Source code</a>
+  </div>
+  <p class="meta">Version {tool.version}, {tool.needs}</p>
+</div>

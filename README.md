@@ -9,11 +9,12 @@ npm run build    # writes dist/
 ```
 
 - Papers: `src/data/papers.json`. Set `"isNew": true` on the latest paper only. A new research field goes in `src/data/index.ts` first.
-- Tools: `src/data/tools.json`. Only `name` and `description` are required.
-- New TexFarm version: put the `.dmg` in `public/downloads/`, delete the old one, and change `file` and `about` in `tools.json`.
+- Scientific tools: `src/data/scientific-tools.json`, a name and a link to the code.
+- House tools: `src/data/house-tools.json`, with one page of documents each in `src/pages/tools/`.
+- New TexFarm version: put the `.dmg` in `public/downloads/`, delete the old one, and change `version` and `file`. Copy new pictures from its `docs/images` to `src/assets/texfarm/`.
 - Members: `src/data/members.json`. Ask before you add a link for someone.
 - A mistake in these files stops the build with a message, and the live site stays as it was.
-- Text: `src/pages/index.astro`.
+- Text: `src/pages/index.astro`. The head, menu and footer of all pages: `src/layouts/Base.astro`.
 - Colors: the variables at the top of `src/styles/global.css`. Honey yellow is a fill behind black, never a text color on the page background.
 
 A push to `main` deploys the site to https://scifarmers.org.

@@ -3,7 +3,8 @@ import { existsSync } from 'node:fs';
 import { z } from 'astro/zod';
 import membersJson from './members.json';
 import papersJson from './papers.json';
-import toolsJson from './tools.json';
+import houseToolsJson from './house-tools.json';
+import scientificToolsJson from './scientific-tools.json';
 
 // Headings on the page, in this order. Add a new research field here first.
 export const fields = ['Genomics', 'Energy economics'] as const;
@@ -44,17 +45,27 @@ export const members = check(
   membersJson,
 );
 
-export const tools = check(
-  'tools.json',
+/** Tools for science. The home page links to their code. */
+export const scientificTools = check(
+  'scientific-tools.json',
+  z.array(z.strictObject({ name: text, url })),
+  scientificToolsJson,
+);
+
+/** Tools that we made for our own work. Each has its documents in src/pages/tools/. */
+export const houseTools = check(
+  'house-tools.json',
   z.array(
     z.strictObject({
       name: text,
+      summary: text,
       description: text,
-      url: url.optional(),
-      features: z.array(text).optional(),
-      image: z.strictObject({ src: file, alt: text, width: z.number().int(), height: z.number().int() }).optional(),
-      download: z.strictObject({ file, label: text, about: text, help: text }).optional(),
+      page: z.string().regex(/^\/tools\/[a-z-]+\/$/, 'must look like /tools/name/'),
+      source: url,
+      version: text,
+      file,
+      needs: text,
     }),
   ),
-  toolsJson,
+  houseToolsJson,
 );

@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import app from '../../assets/texfarm/app.webp';
+import Download from '../../components/Download.astro';
+import Base from '../../layouts/Base.astro';
+import { houseTools } from '../../data';
+
+// One picture for each tool, by its name.
+const pictures: Record<string, { src: ImageMetadata; alt: string }> = {
+  TexFarm: { src: app, alt: 'TexFarm with a short paper: files on the left, text with a chart in the middle, the PDF on the right.' },
+};
+---
+
+<Base title="House tools - SciFarmers" description="Software that SciFarmers made for its own work, free for everyone.">
+  <main id="main" class="wrap page">
+    <h1>House tools</h1>
+    <p class="lead">We made these for our own work. You can use them too.</p>
+    {
+      houseTools.map((tool) => (
+        <section class="house">
+          <div class="prose">
+            <h2><a href={tool.page}>{tool.name}</a></h2>
+            <p><strong>{tool.summary}.</strong> {tool.description}</p>
+          </div>
+          {pictures[tool.name] && (
+            <a href={tool.page}><Image class="shot" {...pictures[tool.name]} /></a>
+          )}
+          <Download tool={tool} docs />
+        </section>
+      ))
+    }
+  </main>
+</Base>

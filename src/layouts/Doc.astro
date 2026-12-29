@@ -1,0 +1,25 @@
+---
+// The documents of one house tool: the Markdown page gives the text, house-tools.json gives the download.
+import Download from '../components/Download.astro';
+import { houseTools } from '../data';
+import Base from './Base.astro';
+
+const { frontmatter, headings } = Astro.props;
+const tool = houseTools.find((t) => t.name === frontmatter.tool);
+if (!tool) throw new Error(`${frontmatter.tool} is not in src/data/house-tools.json`);
+---
+
+<Base title={`${tool.name} - ${tool.summary}`} description={tool.description}>
+  <main id="main" class="wrap page">
+    <p class="crumb"><a href="/tools/">House tools</a></p>
+    <h1>{tool.name}</h1>
+    <p class="lead">{tool.summary}. {tool.description}</p>
+    <Download tool={tool} />
+    <div class="with-toc">
+      <nav class="toc" aria-label="On this page">
+        {headings.filter((h: { depth: number }) => h.depth === 2).map((h: { slug: string; text: string }) => <a href={`#${h.slug}`}>{h.text}</a>)}
+      </nav>
+      <article class="doc"><slot /></article>
+    </div>
+  </main>
+</Base>
