@@ -5,6 +5,21 @@ tool: TexFarm
 
 ## Install
 
+You do not need to install LaTeX or anything else.
+
+### Windows
+
+Download the installer and open it. It needs no administrator rights.
+
+The first time, Windows says **Windows protected your PC**. This is not a bug. Windows shows it for new apps without a paid certificate, and we do not have one.
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+There is no **Run anyway**? Then **Smart App Control** is on, and it blocks every app of this kind. We cannot change that from our side.
+
+### Mac
+
 Download the `.dmg`, open it, and drag **TexFarm** to Applications.
 
 The first time, macOS says **“TexFarm” Not Opened**. This is not a bug. Apple shows it for every app without a paid Apple certificate, and we do not have one. You do this only once:
@@ -16,20 +31,23 @@ The first time, macOS says **“TexFarm” Not Opened**. This is not a bug. Appl
 3. Scroll down to **Security**, and click **Open Anyway** beside TexFarm.
 4. Click **Open Anyway** once more, and enter your password.
 
-You do not need to install LaTeX or anything else.
-
 ## First start
 
 ![The start screen, with the downloads in the corner](../../assets/texfarm/start.png)
 
 1. **Open folder.** Pick the folder that holds your `.tex` files. The app finds the main document by itself.
-2. **Recent projects.** Next time, one click takes you back.
-3. **First start only.** The app downloads two free programs, about 70 MB. Tectonic makes the PDF, and Pandoc makes the Word file. You can already write while they load.
+2. **Open the guide.** This guide is also a LaTeX project in the app. Build it, change it and export it to try everything.
+3. **Recent projects.** Next time, one click takes you back.
+4. **First start only.** The app downloads two free programs, about 70 MB. Tectonic makes the PDF, and Pandoc makes the Word file. You can already write while they load.
 
 If there is no network, the app tries again when you are back online. You can also click **Try again**.
-If you have MacTeX, the app uses it for the PDF.
+If you have TeX Live or MacTeX, the app uses it for the PDF.
+
+The pictures show a Mac. On Windows, press Ctrl instead of ⌘.
 
 ## Write and build
+
+**The first build can take a few minutes.** Tectonic gets the LaTeX packages that your paper uses, and the app shows which one. This needs a network. The next builds take seconds, also without a network.
 
 ![The editor, with the files on the left and the PDF on the right](../../assets/texfarm/write.png)
 
@@ -44,18 +62,32 @@ Long lines always fit the pane, also when the file has hard line breaks. The fil
 ## Updates
 
 The app looks for a new version when it starts, and once a day. Click **Update and restart**, and it does the rest.
-It never updates without your click. To look yourself, choose **TexFarm > Check for Updates**.
+It never updates without your click. To look yourself, click the round arrow beside the version at the bottom right, or choose **Check for Updates** in the menu **TexFarm** on a Mac, or **Help** on Windows.
 
 Version 0.6.1 and older cannot do this. Download the new version once, and replace the old one in Applications.
 
-## Look something up
+## Look up a paper
 
-![A click on a citation shows the paper](../../assets/texfarm/cite.png)
+Every citation leads to its paper, by DOI or through Google Scholar. You do not have to copy a title into the browser.
+
+![A click on the citation of Watson and Crick shows the paper, with buttons for Google Scholar and DOI](../../assets/texfarm/cite.png)
 
 1. **Click a citation.** It also works in the PDF, and with figures and references.
-2. **The paper.** Open it in Google Scholar, or go to its place in the `.bib` file.
+2. **Google Scholar** searches for the title and the first author. ⌘-click a citation goes there at once.
+3. **DOI** opens the paper at its publisher. The button is there when the `.bib` file has a DOI.
+4. **Show in .bib** goes to the entry.
 
-⌘-click a citation to go to Google Scholar at once.
+Click **Open the guide** in the app to try it with these classics:
+
+| Paper | DOI |
+|---|---|
+| Watson and Crick, 1953. The structure of DNA | [10.1038/171737a0](https://doi.org/10.1038/171737a0) |
+| Shannon, 1948. A Mathematical Theory of Communication | [10.1002/j.1538-7305.1948.tb01338.x](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) |
+| Turing, 1937. On Computable Numbers | [10.1112/plms/s2-42.1.230](https://doi.org/10.1112/plms/s2-42.1.230) |
+| Einstein, 1905. Zur Elektrodynamik bewegter Körper | [10.1002/andp.19053221004](https://doi.org/10.1002/andp.19053221004) |
+| Darwin, 1859. On the Origin of Species | A book without a DOI, so the card offers Google Scholar |
+
+To cite a paper, type `\cite{` and then a name or a word of its title. The list shows the entries of your `.bib` file that fit.
 
 ## Export to PDF and Word
 
@@ -68,7 +100,9 @@ What you get in Word:
 
 - Text, tables and equations that you can edit.
 - The numbers of the PDF, for figures, tables, sections and equations.
-- Citations as numbers, with the reference list.
+- A thesis keeps its title page, abbreviations, contents and lists of figures and tables. Word asks once to update the fields. Click **Yes**, and it adds the page numbers.
+- Citations look as in the PDF, with names or with numbers.
+- Links work as in the PDF. Hold ⌘ and click a citation, a figure number or a line of the contents to go there.
 - An image for each part that Word cannot hold, such as an algorithm or a nested table.
 
 A problem in one place does not stop the export. The app lists the places that you should look at.
@@ -94,6 +128,8 @@ Keep your paper in git, so that you can look at each change and take it back.
 
 ## Keys
 
+On Windows, press Ctrl instead of ⌘, and Alt instead of ⌥.
+
 | Keys | Action |
 |---|---|
 | ⌘O | Open a project |
@@ -117,14 +153,14 @@ Tectonic builds most papers without a change. Click **Check** to see what stops 
 | `biblatex` | Add the option `backend=bibtex`, or use `natbib` |
 | `minted` | Use `listings` |
 | EPS figures, PSTricks | Convert the figures to PDF |
-| Lua code | Install MacTeX and choose LuaLaTeX |
+| Lua code | Install TeX Live or MacTeX and choose LuaLaTeX |
 
 Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with the engine that your journal uses.
 
 ## Your files and your privacy
 
 - Your paper stays on your computer. The app has no account, and it sends us nothing about you or your papers.
-- The app writes only what you edit. PDFs and build files go to `~/Library/Caches/texfarm`, not into your project.
+- The app writes only what you edit. PDFs and build files go to a cache folder of the app, not into your project.
 - It asks before it overwrites a change that another program made.
 - The app asks scifarmers.org once a day if there is a new version.
 - Tectonic downloads LaTeX packages when a paper needs them.
@@ -134,7 +170,7 @@ Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with
 ## Help
 
 TexFarm is free, and we work on it in our own time. We fix what we can, but we cannot promise support.
-Write to us with an [issue on GitHub](https://github.com/SciFarmers/TexFarm/issues). Say what you did, what you saw, and which version of macOS you have.
+Write to us with an [issue on GitHub](https://github.com/SciFarmers/TexFarm/issues). Say what you did, what you saw, and which version of macOS or Windows you have.
 
 ## Acknowledgements
 
@@ -152,8 +188,8 @@ TexFarm stands on the work of others. Thank you to everyone who writes and maint
 | [Pandoc](https://github.com/jgm/pandoc) | Makes the Word file | GPL-2.0 or later |
 
 Tectonic and Pandoc are separate programs. The app downloads their official releases and does not change them.
-The menu **TexFarm > Open-Source Licences** lists every library with its licence text.
+The menu entry **Licences** lists every library with its licence text.
 
 Thank you also to Donald Knuth for TeX, to the LaTeX Project, and to the authors of the packages on [CTAN](https://ctan.org).
 
-TexFarm itself is free under the [MIT licence](https://github.com/SciFarmers/TexFarm/blob/main/LICENSE).
+Copyright 2026 The SciFarmers Group. TexFarm is free for noncommercial use, also at universities and in public research. Its [source is public](https://github.com/SciFarmers/TexFarm). Companies need our written permission. The [PolyForm Noncommercial License 1.0.0](https://github.com/SciFarmers/TexFarm/blob/main/LICENSE) has the exact terms.

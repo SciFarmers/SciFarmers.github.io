@@ -63,7 +63,7 @@ export const houseTools = check(
       page: z.string().regex(/^\/tools\/[a-z-]+\/$/, 'must look like /tools/name/'),
       source: url,
       version: text,
-      file,
+      downloads: z.array(z.strictObject({ system: text, file, size: text, needs: text })).min(1),
       needs: text,
     }),
   ),

@@ -9,10 +9,11 @@ const { tool, docs } = Astro.props;
 
 <div>
   <div class="actions">
-    <a class="button primary" href={tool.file} download>Download for Mac</a>
+    {tool.downloads.map((d) => <a class="button primary" href={d.file} download>Download for {d.system}</a>)}
     {docs && <a class="button secondary" href={tool.page}>Read the documents</a>}
     <a class="button secondary" href={tool.source}>Source code</a>
   </div>
-  <p class="meta">Version {tool.version}, {tool.needs}</p>
-  <p class="meta">macOS says “Not Opened”? That is normal. <a href={`${tool.page}#install`}>See how to open it</a></p>
+  <p class="meta">Version {tool.version}. {tool.needs}</p>
+  {tool.downloads.map((d) => <p class="meta">{d.system}: {d.needs}, {d.size}</p>)}
+  <p class="meta">Your computer blocks the app the first time? That is normal. <a href={`${tool.page}#install`}>See how to open it</a></p>
 </div>
