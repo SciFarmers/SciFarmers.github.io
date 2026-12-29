@@ -5,9 +5,16 @@ tool: TexFarm
 
 ## Install
 
-1. Download the `.dmg`, open it, and drag **TexFarm** to Applications.
-2. Open the app. macOS blocks it the first time, because we have not paid for an Apple certificate.
-3. Open **System Settings**, then **Privacy & Security**, and choose **Open Anyway**.
+Download the `.dmg`, open it, and drag **TexFarm** to Applications.
+
+The first time, macOS says **“TexFarm” Not Opened**. This is not a bug. Apple shows it for every app without a paid Apple certificate, and we do not have one. You do this only once:
+
+![The steps in macOS: Done, Privacy & Security, Open Anyway, and Open Anyway once more](../../assets/texfarm/install.png)
+
+1. Click **Done**. Do not click Move to Trash.
+2. Open **System Settings**, then **Privacy & Security**.
+3. Scroll down to **Security**, and click **Open Anyway** beside TexFarm.
+4. Click **Open Anyway** once more, and enter your password.
 
 You do not need to install LaTeX or anything else.
 
