@@ -1,22 +1,22 @@
 [
   {
     "name": "TexFarm",
-    "summary": "A LaTeX editor for Mac and Windows",
-    "description": "Write on the left, read the PDF on the right, and keep every file on your own computer. It exports to PDF and Word.",
+    "summary": "A smart LaTeX editor for papers, on your own computer",
+    "description": "Write on the left and see the PDF on the right. Click a citation to look up its paper, ask your own AI assistant to revise a passage, and export to PDF or to a Word file that your co-authors can edit. Built for macOS and Windows.",
     "page": "/tools/texfarm/",
     "source": "https://github.com/SciFarmers/TexFarm",
-    "version": "0.8.0",
+    "version": "0.8.1",
     "needs": "Free for noncommercial use.",
     "downloads": [
       {
         "system": "Mac",
-        "file": "/downloads/TexFarm_0.8.0_aarch64.dmg",
+        "file": "/downloads/TexFarm_0.8.1_aarch64.dmg",
         "size": "9 MB",
         "needs": "Apple silicon, macOS 13.3 or later"
       },
       {
         "system": "Windows",
-        "file": "/downloads/TexFarm_0.8.0_x64-setup.exe",
+        "file": "/downloads/TexFarm_0.8.1_x64-setup.exe",
         "size": "8 MB",
         "needs": "Windows 10 or 11, 64-bit"
       }

@@ -9,12 +9,15 @@ You do not need to install LaTeX or anything else.
 
 ### Windows
 
-Download the installer and open it. It needs no administrator rights.
+Download the installer. It is for Windows 10 and 11, and it needs no administrator rights.
 
 The first time, Windows says **Windows protected your PC**. This is not a bug. Windows shows it for new apps without a paid certificate, and we do not have one.
 
-1. Click **More info**.
-2. Click **Run anyway**.
+![The steps in Windows: open the installer, More info, and Run anyway](../../assets/texfarm/install-windows.png)
+
+1. Open the installer from your Downloads folder.
+2. Click **More info**.
+3. Click **Run anyway**.
 
 There is no **Run anyway**? Then **Smart App Control** is on, and it blocks every app of this kind. We cannot change that from our side.
 
@@ -36,14 +39,15 @@ The first time, macOS says **“TexFarm” Not Opened**. This is not a bug. Appl
 ![The start screen, with the downloads in the corner](../../assets/texfarm/start.png)
 
 1. **Open folder.** Pick the folder that holds your `.tex` files. The app finds the main document by itself.
-2. **Open the guide.** This guide is also a LaTeX project in the app. Build it, change it and export it to try everything.
-3. **Recent projects.** Next time, one click takes you back.
-4. **First start only.** The app downloads two free programs, about 70 MB. Tectonic makes the PDF, and Pandoc makes the Word file. You can already write while they load.
+2. **New paper.** Start with a small template that builds at once. It has a figure, a table, an equation and a reference list.
+3. **Open the guide.** This guide is also one LaTeX file in the app. Build it, change it and export it to try everything.
+4. **Recent projects.** Next time, one click takes you back.
+5. **First start only.** The app downloads two free programs, about 70 MB. Tectonic makes the PDF, and Pandoc makes the Word file. You can already write while they load.
 
 If there is no network, the app tries again when you are back online. You can also click **Try again**.
 If you have TeX Live or MacTeX, the app uses it for the PDF.
 
-The pictures show a Mac. On Windows, press Ctrl instead of ⌘.
+The pictures show a Mac. The app looks the same on Windows.
 
 ## Write and build
 
@@ -52,10 +56,10 @@ The pictures show a Mac. On Windows, press Ctrl instead of ⌘.
 ![The editor, with the files on the left and the PDF on the right](../../assets/texfarm/write.png)
 
 1. **Files** of your project. Text, images, PDFs, and `.csv` or `.tsv` tables open in tabs.
-2. **Source or Rich.** Rich shows headings, figures, tables and math as they look. The source shows at the cursor.
+2. **Source or Visual.** Visual shows headings, figures, tables and math as they look. The source shows at the cursor.
 3. **Format.** Headings, bold, math, citations, search and text alignment. The alignment changes only the view.
-4. **Build PDF**, or press ⌘S. The app saves by itself.
-5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J to go the other way.
+4. **Build PDF**, or press ⌘S (Windows: Ctrl+S). The app saves by itself.
+5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J (Windows: Ctrl+J) to go the other way.
 
 Long lines always fit the pane, also when the file has hard line breaks. The file itself keeps its breaks, so git shows only your real changes.
 
@@ -73,7 +77,7 @@ Every citation leads to its paper, by DOI or through Google Scholar. You do not 
 ![A click on the citation of Watson and Crick shows the paper, with buttons for Google Scholar and DOI](../../assets/texfarm/cite.png)
 
 1. **Click a citation.** It also works in the PDF, and with figures and references.
-2. **Google Scholar** searches for the title and the first author. ⌘-click a citation goes there at once.
+2. **Google Scholar** searches for the title and the first author. A click with ⌘ (Windows: Ctrl) goes there at once.
 3. **DOI** opens the paper at its publisher. The button is there when the `.bib` file has a DOI.
 4. **Show in .bib** goes to the entry.
 
@@ -99,13 +103,17 @@ To cite a paper, type `\cite{` and then a name or a word of its title. The list 
 What you get in Word:
 
 - Text, tables and equations that you can edit.
-- The numbers of the PDF, for figures, tables, sections and equations.
+- The numbers of the PDF, for figures, tables, sections, equations and theorems.
 - A thesis keeps its title page, abbreviations, contents and lists of figures and tables. Word asks once to update the fields. Click **Yes**, and it adds the page numbers.
 - Citations look as in the PDF, with names or with numbers.
-- Links work as in the PDF. Hold ⌘ and click a citation, a figure number or a line of the contents to go there.
-- An image for each part that Word cannot hold, such as an algorithm or a nested table.
+- Links work as in the PDF. Hold ⌘ (Windows: Ctrl) and click a citation, a figure number or a line of the contents to go there.
+- An image for each part that Word cannot hold, such as an algorithm, a nested table or a rare formula.
 
-A problem in one place does not stop the export. The app lists the places that you should look at.
+**The app checks its own work.** It compares the Word file with the PDF, and lists words, numbers and units that are missing. Click one to see its place.
+
+A problem in one place does not stop the export. No converter is perfect, so read the Word file once before you send it.
+
+Version 0.8.0 and older could write wrong units, such as 10 m for 10 µm, and leave some formulas as code. Please update, and export such a paper again.
 
 ## Find an error
 
@@ -119,7 +127,7 @@ A problem in one place does not stop the export. The app lists the places that y
 
 ![The assistant below the editor](../../assets/texfarm/assistant.png)
 
-1. **Show or hide it**, or press ⌘K.
+1. **Show or hide it**, or press ⌘K (Windows: Ctrl+K).
 2. **Choose the program** that you use, such as Claude Code, Codex or Gemini CLI. Install it and sign in to it first.
 3. **Start** runs it in the folder of your paper.
 4. **Revise selection** sends it the place of the text that you selected. You see the request before it goes out.
@@ -128,20 +136,18 @@ Keep your paper in git, so that you can look at each change and take it back.
 
 ## Keys
 
-On Windows, press Ctrl instead of ⌘, and Alt instead of ⌥.
-
-| Keys | Action |
-|---|---|
-| ⌘O | Open a project |
-| ⌘S or ⌘Enter | Save and build |
-| ⌘E | Switch between Source and Rich |
-| ⌘J | Show this line in the PDF |
-| ⌘B, ⌘I, ⌘/ | Bold, italic, comment |
-| ⌘F | Find and replace |
-| ⌘W, ⌃Tab | Close the tab, go to the next tab |
-| ⌘K | Show or hide the AI assistant |
-| ⌘+, ⌘-, ⌘0 | Make the app larger, smaller or normal |
-| ⌥⌘Q | Hard-wrap the paragraph in the file |
+| Mac | Windows | Action |
+|---|---|---|
+| ⌘O | Ctrl+O | Open a project |
+| ⌘S or ⌘Enter | Ctrl+S or Ctrl+Enter | Save and build |
+| ⌘E | Ctrl+E | Switch between Source and Visual |
+| ⌘J | Ctrl+J | Show this line in the PDF |
+| ⌘B, ⌘I, ⌘/ | Ctrl+B, Ctrl+I, Ctrl+/ | Bold, italic, comment |
+| ⌘F | Ctrl+F | Find and replace |
+| ⌘W, ⌃Tab | Ctrl+W, Ctrl+Tab | Close the tab, go to the next tab |
+| ⌘K | Ctrl+K | Show or hide the AI assistant |
+| ⌘+, ⌘-, ⌘0 | Ctrl++, Ctrl+-, Ctrl+0 | Make the app larger, smaller or normal |
+| ⌥⌘Q | Ctrl+Alt+Q | Hard-wrap the paragraph in the file |
 
 ## A paper that does not build
 
@@ -150,7 +156,7 @@ Tectonic builds most papers without a change. Click **Check** to see what stops 
 | Problem | What to do |
 |---|---|
 | Commands of pdfTeX, some `microtype` options, `latin1` | **Fix all** in the Check list does it |
-| `biblatex` | Add the option `backend=bibtex`, or use `natbib` |
+| `biblatex` | Nothing. The app gets the program Biber once, about 92 MB on a Mac and 45 MB on Windows |
 | `minted` | Use `listings` |
 | EPS figures, PSTricks | Convert the figures to PDF |
 | Lua code | Install TeX Live or MacTeX and choose LuaLaTeX |
@@ -163,7 +169,7 @@ Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with
 - The app writes only what you edit. PDFs and build files go to a cache folder of the app, not into your project.
 - It asks before it overwrites a change that another program made.
 - The app asks scifarmers.org once a day if there is a new version.
-- Tectonic downloads LaTeX packages when a paper needs them.
+- Tectonic downloads LaTeX packages when a paper needs them. The app gets Biber when a paper needs it.
 - Google Scholar gets the title and first author of a paper, and only when you click it.
 - An AI assistant sends text to its own provider. The app never sees your keys.
 
@@ -181,7 +187,7 @@ TexFarm stands on the work of others. Thank you to everyone who writes and maint
 | [Tauri](https://tauri.app) | The app window | MIT or Apache-2.0 |
 | [CodeMirror](https://codemirror.net) | The text editor | MIT |
 | [PDF.js](https://mozilla.github.io/pdf.js/) | Shows the PDF | Apache-2.0 |
-| [KaTeX](https://katex.org) | Draws math in Rich mode | MIT |
+| [KaTeX](https://katex.org) | Draws math in Visual mode | MIT |
 | [xterm.js](https://xtermjs.org) and [portable-pty](https://github.com/wezterm/wezterm) | The terminal of the assistant | MIT |
 | [fflate](https://github.com/101arrowz/fflate) | Reads and writes Word files | MIT |
 | [Tectonic](https://github.com/tectonic-typesetting/tectonic) | Makes the PDF | MIT, with parts under other open-source licences |
