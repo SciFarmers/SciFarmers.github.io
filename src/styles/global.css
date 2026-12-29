@@ -88,6 +88,12 @@ mark {
 .prose > h3 + p { margin-top: 0.5rem; }
 .prose > .button { margin-top: 1.5rem; }
 .topics { display: grid; gap: 2.5rem; }
+.tools { display: grid; gap: 3.5rem; }
+.shot { display: block; margin-top: 1.5rem; border: 2px solid var(--black); border-radius: 0.375rem; overflow: hidden; }
+.shot img { display: block; width: 100%; height: auto; }
+.features { margin-top: 1.5rem; padding-left: 1.25rem; list-style: square; }
+.features li::marker { color: var(--green); }
+.features > * + * { margin-top: 0.5rem; }
 .group + .group { margin-top: 2.5rem; }
 .list { display: grid; gap: 1.5rem; }
 .group .list, .prose + .list { margin-top: 1rem; }

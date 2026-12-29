@@ -1,4 +1,5 @@
 // Checks the JSON files, so that a typo stops the build instead of reaching the site.
+import { existsSync } from 'node:fs';
 import { z } from 'astro/zod';
 import membersJson from './members.json';
 import papersJson from './papers.json';
@@ -9,6 +10,7 @@ export const fields = ['Genomics', 'Energy economics'] as const;
 
 const url = z.string().regex(/^https:\/\/\S+$/, 'must be a link that starts with https://');
 const text = z.string().trim().min(1);
+const file = z.string().refine((path) => path.startsWith('/') && existsSync(`public${path}`), 'must be a file in public/');
 
 function check<T extends z.ZodType>(file: string, schema: T, data: unknown): z.infer<T> {
   const result = schema.safeParse(data);
@@ -44,6 +46,15 @@ export const members = check(
 
 export const tools = check(
   'tools.json',
-  z.array(z.strictObject({ name: text, description: text, url })),
+  z.array(
+    z.strictObject({
+      name: text,
+      description: text,
+      url: url.optional(),
+      features: z.array(text).optional(),
+      image: z.strictObject({ src: file, alt: text, width: z.number().int(), height: z.number().int() }).optional(),
+      download: z.strictObject({ file, label: text, about: text, help: text }).optional(),
+    }),
+  ),
   toolsJson,
 );

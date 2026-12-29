@@ -1,5 +1,28 @@
 [
   {
+    "name": "TexFarm",
+    "description": "A LaTeX editor for the Mac. Write on the left, read the PDF on the right, and keep every file on your own computer. We built it for our own papers.",
+    "features": [
+      "Edit the source, or a view that shows headings, figures, tables and math as they look.",
+      "No LaTeX on your Mac? The app offers to download a small one.",
+      "Export to PDF or Word. The Word file keeps the numbers, tables and references of the PDF.",
+      "Click a citation to find the paper on Google Scholar.",
+      "Run an AI assistant, such as Claude Code, in a terminal beside your text."
+    ],
+    "image": {
+      "src": "/texfarm.webp",
+      "alt": "TexFarm with a short paper about potatoes: the files on the left, the text with a bar chart in the middle, and the finished PDF on the right.",
+      "width": 1600,
+      "height": 1000
+    },
+    "download": {
+      "file": "/downloads/TexFarm_0.5.0_aarch64.dmg",
+      "label": "Download for Mac",
+      "about": "Version 0.5.0, 7 MB, free. For Macs with Apple silicon and macOS 13 or later.",
+      "help": "macOS blocks the first start, because we have not paid for an Apple certificate. Open System Settings, then Privacy & Security, and choose Open Anyway."
+    }
+  },
+  {
     "name": "FunFormer",
     "description": "Predicts regulatory activity from up to 50,000 letters of DNA. We used it to test how well regulatory signals carry over between six vertebrates, from humans to zebrafish.",
     "url": "https://github.com/SciFarmers/funformer"

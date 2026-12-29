@@ -38,6 +38,7 @@ const usedFields = fields.filter((field) => papers.some((paper) => paper.field =
       <nav aria-label="Main">
         <a href="#work">Work</a>
         <a href="#papers">Papers</a>
+        <a href="#tools">Tools</a>
         <a href="#farmers">Farmers</a>
         <a href="#learn">Learn</a>
         <a href="#join">Join</a>
@@ -134,13 +135,32 @@ const usedFields = fields.filter((field) => papers.some((paper) => paper.field =
 
       <section class="wrap row" id="tools">
         <h2>Tools</h2>
-        <div class="topics">
+        <div class="tools">
           {
             tools.map((tool) => (
-              <div class="prose">
-                <h3><a href={tool.url}>{tool.name}</a></h3>
-                <p>{tool.description}</p>
-              </div>
+              <article id={tool.name.toLowerCase()}>
+                <div class="prose">
+                  <h3>{tool.url ? <a href={tool.url}>{tool.name}</a> : tool.name}</h3>
+                  <p>{tool.description}</p>
+                </div>
+                {tool.image && (
+                  <a class="shot" href={tool.image.src}>
+                    <img {...tool.image} loading="lazy" />
+                  </a>
+                )}
+                {tool.features && (
+                  <ul class="features prose">
+                    {tool.features.map((feature) => <li>{feature}</li>)}
+                  </ul>
+                )}
+                {tool.download && (
+                  <div class="prose">
+                    <a class="button primary" href={tool.download.file} download>{tool.download.label}</a>
+                    <p class="meta">{tool.download.about}</p>
+                    <p class="meta">{tool.download.help}</p>
+                  </div>
+                )}
+              </article>
             ))
           }
         </div>
