@@ -11,7 +11,7 @@ npm run build    # writes dist/
 - Papers: `src/data/papers.json`. Set `"isNew": true` on the latest paper only. A new research field goes in `src/data/index.ts` first.
 - Scientific tools: `src/data/scientific-tools.json`, a name and a link to the code.
 - House tools: `src/data/house-tools.json`, with one page of documents each in `src/pages/tools/`.
-- New TexFarm version: put the `.dmg` in `public/downloads/`, delete the old one, and change `version` and `file`. Copy new pictures from its `docs/images` to `src/assets/texfarm/`.
+- New TexFarm version: `npm run dmg` there writes three files to `bundle/website`. Put them into `public/downloads/`, delete the old `.dmg` and `.tar.gz`, and change `version` and `file`. `latest.json` offers the update to every installed app, so test the version first. Copy new pictures from its `docs/images` to `src/assets/texfarm/`.
 - Members: `src/data/members.json`. Ask before you add a link for someone.
 - A mistake in these files stops the build with a message, and the live site stays as it was.
 - Text: `src/pages/index.astro`. The head, menu and footer of all pages: `src/layouts/Base.astro`.

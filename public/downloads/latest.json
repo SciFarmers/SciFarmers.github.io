@@ -1,0 +1,9 @@
+{
+  "version": "0.7.0",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://scifarmers.org/downloads/TexFarm_0.7.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5Ums1VkF5Y1UyTCtaaHVRT1Ewb2FGbDFCd0swWnJoTmZDZHB5M3BZLzlBODY3SmNxb3VlZjJndDQwU3hHNVNVMnB1K3RCTXh0bW43WHlXMkFJa1gwY1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU5MjAwCWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC43LjAKdGkzRWRVQTZ0Z3lrbUt3QnJYaHhqNHVEditUNzQ0d2VhUENiWmtJVEs4Y3o1K2lXVFh5RXo0bUZtSHE2L2s3MFB1Y0kwcEhEWk8wNW1kQUZkcXp3Qmc9PQo="
+    }
+  }
+}

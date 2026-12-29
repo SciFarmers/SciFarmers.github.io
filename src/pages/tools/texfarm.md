@@ -41,6 +41,13 @@ If you have MacTeX, the app uses it for the PDF.
 
 Long lines always fit the pane, also when the file has hard line breaks. The file itself keeps its breaks, so git shows only your real changes.
 
+## Updates
+
+The app looks for a new version when it starts, and once a day. Click **Update and restart**, and it does the rest.
+It never updates without your click. To look yourself, choose **TexFarm > Check for Updates**.
+
+Version 0.6.1 and older cannot do this. Download the new version once, and replace the old one in Applications.
+
 ## Look something up
 
 ![A click on a citation shows the paper](../../assets/texfarm/cite.png)
@@ -116,9 +123,10 @@ Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with
 
 ## Your files and your privacy
 
-- Your paper stays on your computer. The app has no account and no server.
+- Your paper stays on your computer. The app has no account, and it sends us nothing about you or your papers.
 - The app writes only what you edit. PDFs and build files go to `~/Library/Caches/texfarm`, not into your project.
 - It asks before it overwrites a change that another program made.
+- The app asks scifarmers.org once a day if there is a new version.
 - Tectonic downloads LaTeX packages when a paper needs them.
 - Google Scholar gets the title and first author of a paper, and only when you click it.
 - An AI assistant sends text to its own provider. The app never sees your keys.
