@@ -15,4 +15,4 @@ npm run build    # writes dist/
 - Text: `src/pages/index.astro`.
 - Colors: the variables at the top of `src/styles/global.css`. Honey yellow is a fill behind black, never a text color on the page background.
 
-A push to `main` deploys the site to https://scifarmers.github.io.
+A push to `main` deploys the site to https://scifarmers.org.
