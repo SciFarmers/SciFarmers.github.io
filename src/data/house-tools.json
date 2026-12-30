@@ -5,18 +5,18 @@
     "description": "Write on the left and see the PDF on the right. Click a citation to look up its paper, track changes and comment with your co-authors, ask your own AI assistant to revise a passage, and export to PDF or Word. Built for macOS and Windows.",
     "page": "/tools/texfarm/",
     "source": "https://github.com/SciFarmers/TexFarm",
-    "version": "0.9.2",
+    "version": "0.9.3",
     "needs": "Free for noncommercial use.",
     "downloads": [
       {
         "system": "Mac",
-        "file": "/downloads/TexFarm_0.9.2_aarch64.dmg",
+        "file": "/downloads/TexFarm_0.9.3_aarch64.dmg",
         "size": "19 MB",
         "needs": "Apple silicon, macOS 13.3 or later"
       },
       {
         "system": "Windows",
-        "file": "/downloads/TexFarm_0.9.2_x64-setup.exe",
+        "file": "/downloads/TexFarm_0.9.3_x64-setup.exe",
         "size": "17 MB",
         "needs": "Windows 10 or 11, 64-bit"
       }

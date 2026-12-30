@@ -13,6 +13,7 @@ tool: TexFarm
 - **Write without code.** In Visual you type into bold words, headings and table cells as they look.
 - **Better spelling.** Right-click a word with a red line and pick the right one. No text leaves your computer.
 - **Undo and Redo buttons,** and a **Clean up** for files that nobody needs any more.
+- **Shortcuts at hand.** Rest the mouse on a button to see what it does and its keys.
 - **A new look.** Four colour themes and 20 fonts.
 
 [How Review works](#review-with-your-co-authors)
