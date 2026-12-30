@@ -29,7 +29,8 @@
     "name": "My Phan",
     "role": "Independent energy economist",
     "links": [
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/my-t-d-phan-a61631290/" }
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/my-t-d-phan-a61631290/" },
+      { "label": "GitHub", "url": "https://github.com/myptd" }
     ]
   },
   { "name": "Hoang Nguyen", "role": "Student at FPT University", "links": [] },
