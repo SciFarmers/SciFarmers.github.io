@@ -5,7 +5,7 @@
     "links": [
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ndat/" },
       { "label": "GitHub", "url": "https://github.com/datngu" },
-      { "label": "Blog", "url": "https://dattn.com/" }
+      { "label": "Website", "url": "https://www.med.uio.no/klinmed/english/people/aca/thanhdng/" }
     ]
   },
   {
@@ -27,7 +27,7 @@
   },
   {
     "name": "My Phan",
-    "role": "Energy economist",
+    "role": "Independent energy economist",
     "links": [
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/my-t-d-phan-a61631290/" }
     ]
