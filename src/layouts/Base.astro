@@ -4,6 +4,7 @@ import '@fontsource/be-vietnam-pro/400.css';
 import '@fontsource/be-vietnam-pro/600.css';
 import '@fontsource/ibm-plex-mono/400.css';
 import '../styles/global.css';
+import wordmark from '../assets/scifarm.svg?raw';
 
 interface Props {
   title: string;
@@ -35,14 +36,14 @@ const home = Astro.url.pathname === '/' ? '' : '/';
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="wrap masthead" id="top">
-      <a class="brand" href={`${home}#top`}><img src="/logo.webp" width="56" height="56" alt="" />SciFarmers</a>
+      <a class="brand" href={`${home}#top`} aria-label="SciFarm" set:html={wordmark} />
       <nav aria-label="Main">
-        <a href={`${home}#work`}>Work</a>
-        <a href={`${home}#papers`}>Papers</a>
-        <a href={`${home}#tools`}>Tools</a>
+        <a href={`${home}#story`}>Story</a>
         <a href={`${home}#farmers`}>Farmers</a>
-        <a href={`${home}#learn`}>Learn</a>
-        <a href={`${home}#join`}>Join</a>
+        <a href={`${home}#tools`}>Tools</a>
+        <a href={`${home}#papers`}>Papers</a>
+        <a href="/join/">Join</a>
+        <a href="/learn/">Learn</a>
       </nav>
     </header>
 
@@ -50,8 +51,11 @@ const home = Astro.url.pathname === '/' ? '' : '/';
 
     <footer>
       <div class="wrap">
-        <p>SciFarmers. Unfunded and curious.</p>
-        <img src="/logo.webp" width="56" height="56" alt="" />
+        <div>
+          <p>Toward a better animal farm.</p>
+          <p>Copyright © 2026 The SciFarm</p>
+        </div>
+        <span class="brand" role="img" aria-label="SciFarm" set:html={wordmark} />
       </div>
     </footer>
   </body>

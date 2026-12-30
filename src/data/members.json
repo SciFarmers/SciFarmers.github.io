@@ -1,5 +1,13 @@
 [
-  { "name": "Dat Nguyen", "role": "Researcher at the University of Oslo", "links": [] },
+  {
+    "name": "Dat Nguyen",
+    "role": "Postdoc at the University of Oslo",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ndat/" },
+      { "label": "GitHub", "url": "https://github.com/datngu" },
+      { "label": "Blog", "url": "https://dattn.com/" }
+    ]
+  },
   {
     "name": "Binh Le",
     "role": "Software engineer at Stripe",
@@ -9,8 +17,28 @@
       { "label": "Blog", "url": "https://www.binhleblog.com/" }
     ]
   },
-  { "name": "Tuyen Trung Truong", "role": "Professor of mathematics, University of Oslo", "links": [] },
-  { "name": "My Phan", "role": "Energy economist", "links": [] },
+  {
+    "name": "Tuyen Trung Truong",
+    "role": "Professor of mathematics, University of Oslo",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tuyen-trung-truong-a5409b230/" },
+      { "label": "Website", "url": "https://www.mn.uio.no/math/english/people/aca/tuyentt/" }
+    ]
+  },
+  {
+    "name": "My Phan",
+    "role": "Energy economist",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/my-t-d-phan-a61631290/" }
+    ]
+  },
   { "name": "Hoang Nguyen", "role": "Student at FPT University", "links": [] },
-  { "name": "Hoai Phuong Ha", "role": "Professor of computer science, UiT The Arctic University of Norway", "links": [] }
+  {
+    "name": "Hoai Phuong Ha",
+    "role": "Professor of computer science, UiT The Arctic University of Norway",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/phuonghh/" },
+      { "label": "Website", "url": "https://en.uit.no/ansatte/phuong.hoai.ha" }
+    ]
+  }
 ]

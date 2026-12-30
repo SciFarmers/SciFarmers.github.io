@@ -14,7 +14,9 @@ npm run build    # writes dist/
 - New TexFarm version: `scripts/website.sh` in the TexFarm repository does it. `latest.json` offers the update to every installed app, so test the version first.
 - Members: `src/data/members.json`. Ask before you add a link for someone.
 - A mistake in these files stops the build with a message, and the live site stays as it was.
-- Text: `src/pages/index.astro`. The head, menu and footer of all pages: `src/layouts/Base.astro`.
+- Text: `src/pages/index.astro`, `join.astro` and `learn.astro`.
+- Logo: `src/assets/scifarm.svg`. Its colors are at `.brand` in `src/styles/global.css`.
+- The head, menu and footer of all pages: `src/layouts/Base.astro`.
 - Colors: the variables at the top of `src/styles/global.css`. Honey yellow is a fill behind black, never a text color on the page background.
 
 A push to `main` deploys the site to https://scifarmers.org.

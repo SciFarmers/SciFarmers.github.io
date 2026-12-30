@@ -46,7 +46,10 @@ body > .masthead { max-width: none; background: var(--bar); padding-inline: max(
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 0.25rem 2rem; padding-block: 1.25rem;
 }
-.brand { display: inline-flex; align-items: center; gap: 0.625rem; font: 750 1.375rem/1.2 var(--display); letter-spacing: -0.02em; text-decoration: none; }
+/* The name as a drawing: src/assets/scifarm.svg. */
+.brand { --glass: #f7fcf9; --farm: var(--black); --box: #f6d77a; display: inline-block; }
+.brand:hover { background: none; }
+.brand svg { display: block; height: 3.125rem; width: auto; }
 nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-inline: -0.25rem; }
 nav a { padding: 0.5rem 0.25rem; font-size: 0.9375rem; text-decoration: none; }
 
@@ -58,6 +61,9 @@ mark {
   padding: 0.04em 0.14em 0.1em; margin-top: 0.04em; border-radius: 0.14em;
 }
 .lead { margin-top: 1.5rem; font-size: clamp(1.125rem, 2.4vw, 1.5rem); line-height: 1.45; }
+/* As wide as the headline above it. Below 42rem the headline has two lines, and this fills the screen. */
+.slogan { font-size: calc(clamp(3rem, 11vw, 7.5rem) * 0.4715); line-height: 1.2; }
+@media (max-width: 42rem) { .slogan { font-size: calc((100vw - 3rem) / 20); } }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 
 .button {
@@ -95,7 +101,6 @@ mark {
 .prose > * + * { margin-top: 1rem; }
 .prose > h3 + p { margin-top: 0.5rem; }
 .prose > .button { margin-top: 1.5rem; }
-.topics { display: grid; gap: 2.5rem; }
 .group + .group { margin-top: 2.5rem; }
 .list { display: grid; gap: 1.5rem; }
 .group .list, .prose + .list { margin-top: 1rem; }
@@ -116,6 +121,7 @@ mark {
 /* Pages under /tools */
 .page { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3rem, 8vw, 6rem); }
 .page h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); }
+.page-body { margin-top: 2.5rem; }
 .crumb { margin-bottom: 1rem; font-size: 0.9375rem; }
 .house { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 6vw, 4rem); padding-top: 2.5rem; border-top: 1px solid var(--line); }
 .with-toc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3.2fr); gap: 2rem 3rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
@@ -137,8 +143,12 @@ mark {
 .doc td:first-child { white-space: nowrap; font-weight: 600; }
 .doc code { padding: 0.1em 0.3em; background: #f1f3f2; border-radius: 0.2rem; font: 0.9em var(--mono); }
 
+/* On a short page the footer stays at the bottom of the window. */
+body { display: flex; flex-direction: column; min-height: 100vh; }
+body > main { flex: 1 0 auto; }
 footer { background: var(--deep); color: var(--paper); }
-footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 2rem; }
+footer .brand { --leaf: #62b083; --leaf-2: #8fd0aa; --glass: #2b5c48; }
+footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 2rem; }
 
 @media (max-width: 44rem) {
   .with-toc { grid-template-columns: minmax(0, 1fr); }

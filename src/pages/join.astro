@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+
+const orgUrl = 'https://github.com/SciFarmers';
+---
+
+<Base title="Join us - SciFarm" description="How to join SciFarmers, a volunteer research group.">
+  <main id="main" class="wrap page">
+    <h1>Join us</h1>
+    <div class="page-body">
+      <div class="prose">
+        <p>
+          We are not actively recruiting, but we like hearing from curious people. Work through{' '}
+          <a href="/learn/">the material that our members start with</a> first. Then write to us and tell us what you want to find out.
+        </p>
+        <p>Honesty is required.</p>
+        {/* Temporary target until the group has a shared contact address. */}
+        <a class="button primary" href={orgUrl}>Find us on GitHub</a>
+      </div>
+    </div>
+  </main>
+</Base>
