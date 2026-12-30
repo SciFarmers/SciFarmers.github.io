@@ -8,8 +8,10 @@ tool: TexFarm
 - **See every change.** New text is blue, and removed text is red with a line through it. You see it while you write, and in the PDF.
 - **Comment like on paper.** Select words in the text or in the PDF, and write what you think.
 - **Work with anybody.** Send one PDF. Your co-authors answer in their own PDF reader, and TexFarm reads their comments back.
+- **Approve with one click.** When a co-author crossed out, inserted or replaced words, TexFarm changes your text. When it is not sure of the place, it leaves the text alone and takes you there.
 - **A report of all comments,** with names, dates and decisions.
 - **Write without code.** In Visual you type into bold words, headings and table cells as they look.
+- **Better spelling.** Right-click a word with a red line and pick the right one. No text leaves your computer.
 - **A new look.** Four colour themes and 20 fonts.
 
 [How Review works](#review-with-your-co-authors)
@@ -86,7 +88,7 @@ Long lines always fit the pane, also when the file has hard line breaks. The fil
 3. **Comment.** Select words in the text or in the PDF, and write what you think.
 4. **Export** makes one PDF with the changes and comments for your co-authors. Every PDF reader shows the comments.
 
-**Import**, over the PDF, reads the comments that your co-authors wrote into that PDF. **Approve** and **Reject** record your decision. You change the text yourself.
+**Import**, over the PDF, reads the comments that your co-authors wrote into that PDF. When a co-author crossed out, inserted or replaced words, **Approve** makes that change in your `.tex` file. ⌘Z takes it back. For all other comments, **Approve** and **Reject** record your decision.
 **Export > Comment report** lists every comment with names, dates and decisions.
 
 Your comments and the kept version stay in a folder of the app on your computer, and not in your project.

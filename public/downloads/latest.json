@@ -1,13 +1,13 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://scifarmers.org/downloads/TexFarm_0.9.0_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UnBjRW9sblhGOGEwTkpPUEl3cFZMRjBtLzdHVVd3Qnk5bHNmejlwd1dSOTN6dCszLzF1c05HQ1BhUHBtSjFXVDJUVjNEdWZCS0dOMmxiampaN1JxRFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1MjE4CWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKQTdLaythZ1FDNFhZbnVHTk93Wm80TVhRb2hxby9vTnhNSHpqZ280c3g4OU5CRHNsTjBMTVZhK2FncUZacnFSWmhOV0RMcUovQ0RjTm5INE94aS9XQmc9PQo="
+      "url": "https://scifarmers.org/downloads/TexFarm_0.9.1_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UnA2VVI5c0V2WUt1L3RWNzRacHcxbkFNeTFWdTZlVHF3Njh2dFlLSzlRWlAzNkZ5TDVHVmpPTE9SM2I2WXFMV0ZScS9xOHgwM21Db3NHYXVqNG5BRXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI4NTg2CWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjEKM2ErTVNSQ1IydU1oZHdrRVhsbER5T0REV1dDMVJyV1ozUE1QL2dmcnlCbTNKcm9pZVhDbUwxUm9IcHh5YkpHNnpVcTlkYjFQWDA3WDI4aUxvUEs0QWc9PQo="
     },
     "windows-x86_64": {
-      "url": "https://scifarmers.org/downloads/TexFarm_0.9.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5Ump3NmZWVXJDbWF4dERoeHVRM3grR2JXcVdNWnIyMGU5SVhFY3hFSVdadk0yTUNrbG1yTVYxTUc5VDhHVXo5KzNCbTgvbzRYZEY1aVQ0MWRUL0hUaGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI2NzE5CWZpbGU6VGV4RmFybV8wLjkuMF94NjQtc2V0dXAuZXhlCkZUN0VVT1RKTDBCQVZoSUdMVG94aFRjemdRWnFwQXZKQ3NpRFpNT0tIb0xTQ2dmNjZIKzZGMU5SUkRPRFZDTGh4YUF5QW41NUpmVTkwNW1FTjVtdUF3PT0K"
+      "url": "https://scifarmers.org/downloads/TexFarm_0.9.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UmdPbkZHcmdhR0VEaEJ1dXpBQnFLY1JtSjVoRGFVSjQ0RWpMdllRYnpldjBqTzg4NVJDVFhHYkVyc004ekhkSTZTUEQ2NityUzNwbmtkRzV0OThJRHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI5NzgxCWZpbGU6VGV4RmFybV8wLjkuMV94NjQtc2V0dXAuZXhlCnFWRHNSY2NtWXdrVXJhc2hoS3FSTmsyRTg1RXUrQTRXM21zQzdwTVBrU04vUFR2a2hMOVhhR1gvWjNkY3BJTklNVzJtUWpOVzZYUm5iUzZocG9WTEFRPT0K"
     }
   }
 }
