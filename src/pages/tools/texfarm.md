@@ -10,6 +10,8 @@ tool: TexFarm
 - **Work with anybody.** Send one PDF. Your co-authors answer in their own PDF reader, and TexFarm reads their comments back.
 - **Approve with one click.** When a co-author crossed out, inserted or replaced words, TexFarm changes your text. When it is not sure of the place, it leaves the text alone and takes you there.
 - **A report of all comments,** with names, dates and decisions.
+- **Read the abstract at once.** Click a citation, and the card shows the abstract of the paper. On a Mac since 0.9.4.
+- **Check a reference without leaving your place.** Click it, in the text or in the PDF, and see the section, figure, table or equation. On a Mac since 0.9.4.
 - **Write without code.** In Visual you type into bold words, headings and table cells as they look.
 - **Better spelling.** Right-click a word with a red line and pick the right one. No text leaves your computer.
 - **Undo and Redo buttons,** and a **Clean up** for files that nobody needs any more.
@@ -106,12 +108,14 @@ Version 0.6.1 and older cannot do this. Download the new version once, and repla
 
 Every citation leads to its paper, by DOI or through Google Scholar. You do not have to copy a title into the browser.
 
-![A click on the citation of Watson and Crick shows the paper, with buttons for Google Scholar and DOI](../../assets/texfarm/cite.png)
+![A click on the citation of Shannon shows the paper and its abstract, with buttons for Google Scholar and DOI](../../assets/texfarm/cite.png)
 
 1. **Click a citation.** It also works in the PDF, and with figures and references.
 2. **Google Scholar** searches for the title and the first author. A click with ⌘ (Windows: Ctrl) goes there at once.
 3. **DOI** opens the paper at its publisher. The button is there when the `.bib` file has a DOI.
 4. **Show in .bib** goes to the entry.
+
+**The abstract** shows on the card too, on a Mac since 0.9.4. It comes from your `.bib` file, or from Europe PMC and OpenAlex when the paper has a DOI. Not every paper has one there.
 
 Click **Open the guide** in the app to try it with these classics:
 
@@ -202,6 +206,7 @@ Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with
 - It asks before it overwrites a change that another program made.
 - The app asks scifarmers.org once a day if there is a new version.
 - Tectonic downloads LaTeX packages when a paper needs them. The app gets Biber when a paper needs it.
+- When you click a citation without an abstract in your `.bib` file, the app sends its DOI to Europe PMC and OpenAlex, and nothing else. The tick **Abstracts from the web** on the card turns this off.
 - Google Scholar gets the title and first author of a paper, and only when you click it.
 - An AI assistant sends text to its own provider. The app never sees your keys.
 

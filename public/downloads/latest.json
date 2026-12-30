@@ -1,13 +1,9 @@
 {
-  "version": "0.9.3",
+  "version": "0.9.4",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://scifarmers.org/downloads/TexFarm_0.9.3_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UmlWNU1wNml2VkxiL3FSNVFXdEpUU203Zm50ZlllcTQrZjZtRGEyTC9CM3MyWW5CdE02ZmZkdTJ2MWlzRytQNmZoRmlxZzhYOVVYUkgwZk5PRHE1NWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzMDMwCWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjMKVldJd2c3ZUlaMFpENEtrSFl1d1RyZHZPUU1xUUpnTjI4ajFIREluQ1Q3NlpkdFZpV1AyM3I2THNZUjdneHFHZGVIMUwvMFMvWmE3OUdGWXc2ekhTQlE9PQo="
-    },
-    "windows-x86_64": {
-      "url": "https://scifarmers.org/downloads/TexFarm_0.9.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5Um1Rem5JUmpkajBLYWx1QmZhWVJPRHVTbHNxUWhHY3Z3SWtkWWFSNFhmQlR6SE5keXFidGdoTnp0cmVKODdmRjRZK2ZxVFRScjNOcHRPcWNnV3BlbEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1MTI4CWZpbGU6VGV4RmFybV8wLjkuM194NjQtc2V0dXAuZXhlCmFmNkViaXJhc0NyQUNhSFl6SG1XVHNheGM4QTJBNVpnMzhxSHhrOVlPejhvNkE3K3QvUXBlbWZ5VzBNWFNnRGRLRG4yMEt4ODBYckk3QlBGNFEreENBPT0K"
+      "url": "https://scifarmers.org/downloads/TexFarm_0.9.4_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UnRXT2ZwdzQxL1NudEppUDFpakJSaC95T1poVnlFUm9ic2poM2N3NmhCelYzOWFlamNzSFZ4UDkxWnBnUFovY0VWNmkxMVZGQ3p1M2tuakZiSjRuZVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjczOTQyCWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjQKek80OXRFS3QvV3g5TzBhWFl2Q2szUCtmQTd3OWZyTkJ2VlFhZlhobEF5dWNYSEVYUjlLVWJ4V1Q3V0NpRTFiQnlqbHk3MVY1aVdTVUhEMkZJR0ZRREE9PQo="
     }
   }
 }
