@@ -3,6 +3,17 @@ layout: ../../layouts/Doc.astro
 tool: TexFarm
 ---
 
+## New in 0.9
+
+- **See every change.** New text is blue, and removed text is red with a line through it. You see it while you write, and in the PDF.
+- **Comment like on paper.** Select words in the text or in the PDF, and write what you think.
+- **Work with anybody.** Send one PDF. Your co-authors answer in their own PDF reader, and TexFarm reads their comments back.
+- **A report of all comments,** with names, dates and decisions.
+- **Write without code.** In Visual you type into bold words, headings and table cells as they look.
+- **A new look.** Four colour themes and 20 fonts.
+
+[How Review works](#review-with-your-co-authors)
+
 ## Install
 
 You do not need to install LaTeX or anything else.
@@ -45,7 +56,7 @@ The first time, macOS says **“TexFarm” Not Opened**. This is not a bug. Appl
 5. **First start only.** The app downloads two free programs, about 70 MB. Tectonic makes the PDF, and Pandoc makes the Word file. You can already write while they load.
 
 If there is no network, the app tries again when you are back online. You can also click **Try again**.
-If you have TeX Live or MacTeX, the app uses it for the PDF.
+The app builds with Tectonic. If you have TeX Live or MacTeX, you can choose pdfLaTeX, XeLaTeX or LuaLaTeX in the top bar.
 
 The pictures show a Mac. The app looks the same on Windows.
 
@@ -56,12 +67,29 @@ The pictures show a Mac. The app looks the same on Windows.
 ![The editor, with the files on the left and the PDF on the right](../../assets/texfarm/write.png)
 
 1. **Files** of your project. Text, images, PDFs, and `.csv` or `.tsv` tables open in tabs.
-2. **Source or Visual.** Visual shows headings, figures, tables and math as they look. The source shows at the cursor.
+2. **Source or Visual.** Visual shows headings, figures, tables and math as they look, and you edit them that way. Stay on **Visual** with the mouse for the tick **Show code**.
 3. **Format.** Headings, bold, math, citations, search and text alignment. The alignment changes only the view.
 4. **Build PDF**, or press ⌘S (Windows: Ctrl+S). The app saves by itself.
-5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J (Windows: Ctrl+J) to go the other way.
+5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J (Windows: Ctrl+J) to go the other way. ⌘F (Windows: Ctrl+F) searches here when the mouse is over it.
+6. **The two arrows** match the sides. → brings the PDF to the place in the source, and ← brings the source to the place in the PDF.
+7. **Font** offers 20 fonts for the text that you write. Source and Visual keep a font each.
+8. **Look** changes the colours: Fresh mint, White paper, Warm sun or Quiet night.
 
 Long lines always fit the pane, also when the file has hard line breaks. The file itself keeps its breaks, so git shows only your real changes.
+
+## Review with your co-authors
+
+![Review: new text in blue in the editor and in the PDF, and a button to comment on the selected words](../../assets/texfarm/review.png)
+
+1. **Writing or Review.** Review shows changes and comments. Writing is the paper alone.
+2. **Track changes** keeps the version of now, or compares with an older folder. New text is blue, and removed text is red with a line through it. Your `.tex` files stay clean.
+3. **Comment.** Select words in the text or in the PDF, and write what you think.
+4. **Export** makes one PDF with the changes and comments for your co-authors. Every PDF reader shows the comments.
+
+**Import**, over the PDF, reads the comments that your co-authors wrote into that PDF. **Approve** and **Reject** record your decision. You change the text yourself.
+**Export > Comment report** lists every comment with names, dates and decisions.
+
+Your comments and the kept version stay in a folder of the app on your computer, and not in your project.
 
 ## Updates
 
@@ -143,7 +171,7 @@ Keep your paper in git, so that you can look at each change and take it back.
 | ⌘E | Ctrl+E | Switch between Source and Visual |
 | ⌘J | Ctrl+J | Show this line in the PDF |
 | ⌘B, ⌘I, ⌘/ | Ctrl+B, Ctrl+I, Ctrl+/ | Bold, italic, comment |
-| ⌘F | Ctrl+F | Find and replace |
+| ⌘F | Ctrl+F | Find in the PDF or in the source, wherever the mouse is |
 | ⌘W, ⌃Tab | Ctrl+W, Ctrl+Tab | Close the tab, go to the next tab |
 | ⌘K | Ctrl+K | Show or hide the AI assistant |
 | ⌘+, ⌘-, ⌘0 | Ctrl++, Ctrl+-, Ctrl+0 | Make the app larger, smaller or normal |
@@ -198,4 +226,4 @@ The menu entry **Licences** lists every library with its licence text.
 
 Thank you also to Donald Knuth for TeX, to the LaTeX Project, and to the authors of the packages on [CTAN](https://ctan.org).
 
-Copyright 2026 The SciFarmers Group. TexFarm is free for noncommercial use, also at universities and in public research. Its [source is public](https://github.com/SciFarmers/TexFarm). Companies need our written permission. The [PolyForm Noncommercial License 1.0.0](https://github.com/SciFarmers/TexFarm/blob/main/LICENSE) has the exact terms.
+Copyright 2026 The SciFarmers Group. TexFarm is free for noncommercial use, also at universities and in public research. The [source up to version 0.8](https://github.com/SciFarmers/TexFarm) is public. Companies need our written permission. The [PolyForm Noncommercial License 1.0.0](https://github.com/SciFarmers/TexFarm/blob/main/LICENSE) has the exact terms.

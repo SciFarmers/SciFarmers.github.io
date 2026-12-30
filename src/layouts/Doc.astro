@@ -6,13 +6,16 @@ import Base from './Base.astro';
 
 const { frontmatter, headings } = Astro.props;
 const tool = houseTools.find((t) => t.name === frontmatter.tool);
+// A tool can have its name as a drawing.
+const marks = import.meta.glob<string>('../assets/*/wordmark.svg', { eager: true, query: '?raw', import: 'default' });
+const mark = marks[`../assets/${frontmatter.tool.toLowerCase()}/wordmark.svg`];
 if (!tool) throw new Error(`${frontmatter.tool} is not in src/data/house-tools.json`);
 ---
 
 <Base title={`${tool.name} - ${tool.summary}`} description={tool.description}>
-  <main id="main" class="wrap page">
+  <main id="main" class="wrap page mint">
     <p class="crumb"><a href="/tools/">House tools</a></p>
-    <h1>{tool.name}</h1>
+    {mark ? <h1 class="mark" set:html={mark} /> : <h1>{tool.name}</h1>}
     <p class="lead">{tool.summary}. {tool.description}</p>
     <Download tool={tool} />
     <div class="with-toc">

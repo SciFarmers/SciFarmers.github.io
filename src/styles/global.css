@@ -1,9 +1,16 @@
-/* Paper and honey match the group's caption_news videos; green and red are from Sanzo Wada. */
+/* Soft mint, the default look of TexFarm. */
 :root {
-  --paper: #ffffff;
-  --black: #111314;
-  --honey: #fcc81a; /* fill behind black only: too light for text on paper */
-  --green: #1a7444;
+  --paper: #ffffff; /* cards */
+  --ground: #f1f8f4;
+  --bar: #e0efe7;
+  --black: #24352e;
+  --soft: #c2dfcf; /* fill behind dark text only: too light for text on paper */
+  --deep: #1f4a39; /* headings and the footer */
+  --line: #cfe4d9;
+  --leaf: #3f8f63;
+  --leaf-2: #62b083;
+  --vein: #e2f3e8;
+  --green: #3f7d65;
   --red: #e31f26; /* tiny shapes only */
 
   --display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
@@ -15,25 +22,26 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--paper);
+  background: var(--ground);
   color: var(--black);
   font: 400 1.0625rem/1.65 var(--body);
 }
 h1, h2, h3, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
-h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; }
+h1, h2, h3 { color: var(--deep); font-family: var(--display); line-height: 1.15; text-wrap: balance; }
 h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
 h3 { font-size: 1.25rem; font-weight: 650; }
 section[id] { scroll-margin-top: 1rem; }
 
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-a:hover { background: var(--honey); }
+a:hover { background: var(--soft); }
 :focus-visible { outline: 3px solid var(--black); outline-offset: 3px; }
 
 .wrap { width: 100%; max-width: 68rem; margin-inline: auto; padding-inline: 1.5rem; }
-.skip { position: absolute; left: 1rem; top: -4rem; padding: 0.5rem 1rem; background: var(--honey); z-index: 1; }
+.skip { position: absolute; left: 1rem; top: -4rem; padding: 0.5rem 1rem; background: var(--soft); z-index: 1; }
 .skip:focus { top: 1rem; }
 
+body > .masthead { max-width: none; background: var(--bar); padding-inline: max(1.5rem, calc((100% - 65rem) / 2)); }
 .masthead {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 0.25rem 2rem; padding-block: 1.25rem;
@@ -46,31 +54,31 @@ nav a { padding: 0.5rem 0.25rem; font-size: 0.9375rem; text-decoration: none; }
 h1 { font-size: clamp(3rem, 11vw, 7.5rem); font-weight: 800; line-height: 0.98; letter-spacing: -0.045em; }
 mark {
   color: inherit; white-space: nowrap;
-  background: var(--honey); display: inline-block;
-  padding: 0.04em 0.1em 0.1em; margin-top: 0.04em;
+  background: var(--soft); display: inline-block;
+  padding: 0.04em 0.14em 0.1em; margin-top: 0.04em; border-radius: 0.14em;
 }
 .lead { margin-top: 1.5rem; font-size: clamp(1.125rem, 2.4vw, 1.5rem); line-height: 1.45; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 
 .button {
-  display: inline-block; padding: 0.75rem 1.375rem; border: 2px solid; border-radius: 0.375rem;
+  display: inline-block; padding: 0.8rem 1.5rem; border: 0; border-radius: 999px;
   font-weight: 600; line-height: 1.4; text-decoration: none;
   transition: background-color 0.15s, color 0.15s;
 }
-.primary { background: var(--honey); border-color: var(--black); }
-.primary:hover { background: var(--black); color: var(--honey); }
-.secondary { color: var(--green); border-color: var(--green); }
-.secondary:hover { background: var(--green); color: var(--paper); }
+.primary { background: var(--green); color: #fff; }
+.primary:hover { background: #2f644f; color: #fff; }
+.secondary { background: var(--soft); color: var(--deep); }
+.secondary:hover { background: #a6cfb9; color: var(--deep); }
 
 .field {
   margin-top: clamp(3.5rem, 8vw, 5.5rem); padding-block: 0.5rem; overflow: hidden;
-  border-block: 1px solid var(--black); font-family: var(--mono); font-size: max(1rem, 1.7vw);
+  border-block: 1px solid var(--line); background: var(--bar); font-family: var(--mono); font-size: max(1rem, 1.7vw);
   cursor: default;
 }
 .furrow { display: flex; justify-content: center; }
 .furrow span { flex: 0 0 1.7em; text-align: center; line-height: 1.7; transition: background-color 0.4s; }
-.furrow .mutated { background: var(--honey); transition: none; }
-.furrow .variant { position: relative; background: var(--honey); outline: 1.5px solid var(--black); }
+.furrow .mutated { background: var(--soft); transition: none; }
+.furrow .variant { position: relative; background: var(--soft); outline: 1.5px solid var(--black); }
 .variant svg {
   position: absolute; left: 50%; bottom: calc(100% + 1.5px); width: 1.7em; translate: -50% 0;
   background: var(--paper); fill: none; stroke: var(--black); stroke-width: 2; stroke-linejoin: round;
@@ -81,7 +89,7 @@ mark {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 1.25rem 3rem; align-items: first baseline;
   padding-block: clamp(2.75rem, 6vw, 4.5rem);
 }
-.row + .row::before { content: ''; grid-column: 1 / -1; border-top: 1px solid var(--black); margin-bottom: clamp(1.5rem, 5vw, 3.25rem); }
+.row + .row::before { content: ''; grid-column: 1 / -1; border-top: 1px solid var(--line); margin-bottom: clamp(1.5rem, 5vw, 3.25rem); }
 .row + .row { padding-top: 0; }
 .prose { max-width: 38rem; }
 .prose > * + * { margin-top: 1rem; }
@@ -109,8 +117,8 @@ mark {
 .page { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3rem, 8vw, 6rem); }
 .page h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); }
 .crumb { margin-bottom: 1rem; font-size: 0.9375rem; }
-.house { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 6vw, 4rem); padding-top: 2.5rem; border-top: 1px solid var(--black); }
-.with-toc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3.2fr); gap: 2rem 3rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--black); }
+.house { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 6vw, 4rem); padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.with-toc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3.2fr); gap: 2rem 3rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
 .toc { display: block; position: sticky; top: 1.5rem; align-self: start; font-size: 0.9375rem; }
 .toc a { display: block; padding: 0.3rem 0; text-decoration: none; }
 .doc > * + * { margin-top: 1rem; }
@@ -129,7 +137,7 @@ mark {
 .doc td:first-child { white-space: nowrap; font-weight: 600; }
 .doc code { padding: 0.1em 0.3em; background: #f1f3f2; border-radius: 0.2rem; font: 0.9em var(--mono); }
 
-footer { background: var(--black); color: var(--paper); }
+footer { background: var(--deep); color: var(--paper); }
 footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 2rem; }
 
 @media (max-width: 44rem) {
@@ -143,3 +151,21 @@ footer .wrap { display: flex; align-items: center; justify-content: space-betwee
   html { scroll-behavior: auto; }
   .button, .furrow span { transition: none; }
 }
+
+/* The house tools look like TexFarm: soft mint, round corners and a sprout. */
+.mint .mark svg { display: block; width: min(26rem, 100%); height: auto; fill: currentColor; }
+.mint .shot, .mint.page .doc img { border: 1px solid var(--line); border-radius: 0.9rem; box-shadow: 0 8px 28px #1c3f311f; }
+.mint .with-toc { border-top-color: var(--line); }
+.mint .toc { padding: 0.9rem 1.1rem; background: #fff; border-radius: 1rem; }
+.mint .toc a { padding-inline: 0.5rem; border-radius: 0.5rem; }
+.mint .doc h2 { display: flex; align-items: center; gap: 0.6rem; }
+.mint .doc h2::before {
+  content: ''; flex: none; width: 1.5rem; height: 1.5rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22V11' stroke='%231f4a39' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M12 13C4 13 2 8 2 4c6 0 10 2 10 9z' fill='%233f8f63'/%3E%3Cpath d='M12 11c0-6 4-8 10-8 0 5-3 8-10 8z' fill='%2362b083'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.mint .doc table { width: fit-content; max-width: 100%; background: #fff; border-radius: 0.9rem; }
+.mint .doc th, .mint .doc td { padding-inline: 1rem; border-bottom-color: #e6f1eb; }
+.mint .doc tr:last-child td { border-bottom: 0; }
+.mint .doc th { background: #e0efe7; color: var(--deep); }
+.mint .doc code { background: #dcece3; }
+.house.mint { padding: clamp(1.25rem, 4vw, 2.5rem); border: 0; border-radius: 1.5rem; background: #e9f4ee; }
