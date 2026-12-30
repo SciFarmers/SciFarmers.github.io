@@ -12,6 +12,7 @@ tool: TexFarm
 - **A report of all comments,** with names, dates and decisions.
 - **Write without code.** In Visual you type into bold words, headings and table cells as they look.
 - **Better spelling.** Right-click a word with a red line and pick the right one. No text leaves your computer.
+- **Undo and Redo buttons,** and a **Clean up** for files that nobody needs any more.
 - **A new look.** Four colour themes and 20 fonts.
 
 [How Review works](#review-with-your-co-authors)
