@@ -71,7 +71,7 @@ The pictures show a Mac. The app looks the same on Windows.
 
 ## Write and build
 
-**The first build can take a few minutes.** Tectonic gets the LaTeX packages that your paper uses, and the app shows which one. This needs a network. The next builds take seconds, also without a network.
+**The first build can take a few minutes.** Tectonic gets the LaTeX packages that your paper uses, and the app shows which one. This needs a network. The next builds take seconds, also without a network. Tectonic can write only into its own build folder, so a paper from somebody else cannot change your files.
 
 ![The editor, with the files on the left and the PDF on the right](../../assets/texfarm/write.png)
 

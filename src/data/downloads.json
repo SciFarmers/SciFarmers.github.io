@@ -59,17 +59,17 @@
     "978874185": {
       "system": "Mac",
       "name": "TexFarm_0.9.7_aarch64.dmg",
-      "count": 0
+      "count": 1
     },
     "978874195": {
       "system": "Mac",
       "name": "TexFarm_0.9.7_aarch64.app.tar.gz",
-      "count": 0
+      "count": 1
     },
     "978874200": {
       "system": "Windows",
       "name": "TexFarm_0.9.7_x64-setup.exe",
-      "count": 0
+      "count": 1
     }
   }
 }
