@@ -10,11 +10,11 @@ tool: TexFarm
 - **Work with anybody.** Send one PDF. Your co-authors answer in their own PDF reader, and TexFarm reads their comments back.
 - **Approve with one click.** When a co-author crossed out, inserted or replaced words, TexFarm changes your text. When it is not sure of the place, it leaves the text alone and takes you there.
 - **A report of all comments,** with names, dates and decisions.
-- **Repair a broken paper.** Click **Repair the errors** after a build with errors. TeX itself tests every idea, and you see the list before anything changes. On a Mac since 0.9.6.
-- **Keep versions by name,** such as “First submission”, and see what changed since any of them. On a Mac since 0.9.6.
-- **A built-in terminal for native AI assistants.** Drag it to the place that you like. On a Mac since 0.9.6.
-- **Read the abstract at once.** Click a citation, and the card shows the abstract of the paper. On a Mac since 0.9.4.
-- **Check a reference without leaving your place.** Click it, in the text or in the PDF, and see the section, figure, table or equation. On a Mac since 0.9.4.
+- **Repair a broken paper.** Click **Repair the errors** after a build with errors. TeX itself tests every idea, and you see the list before anything changes.
+- **Keep versions by name,** such as “First submission”, and see what changed since any of them.
+- **A built-in terminal for native AI assistants.** Drag it to the place that you like.
+- **Read the abstract at once.** Click a citation, and the card shows the abstract of the paper.
+- **Check a reference without leaving your place.** Click it, in the text or in the PDF, and see the section, figure, table or equation.
 - **Write without code.** In Visual you type into bold words, headings and table cells as they look.
 - **Better spelling.** Right-click a word with a red line and pick the right one. No text leaves your computer.
 - **Undo and Redo buttons,** and a **Clean up** for files that nobody needs any more.
@@ -95,7 +95,7 @@ Long lines always fit the pane, also when the file has hard line breaks. The fil
 3. **Comment.** Select words in the text or in the PDF, and write what you think.
 4. **Export** makes one PDF with the changes and comments for your co-authors. Every PDF reader shows the comments.
 
-**Versions.** Give a version a name when you keep it, such as “Sent to co-authors”. It stays in the list until you delete it, also after **Stop**. The pencil beside a version renames or deletes it. A deleted version goes to the trash of your computer. On a Mac since 0.9.6.
+**Versions.** Give a version a name when you keep it, such as “Sent to co-authors”. It stays in the list until you delete it, also after **Stop**. The pencil beside a version renames or deletes it. A deleted version goes to the trash of your computer.
 
 **Import**, over the PDF, reads the comments that your co-authors wrote into that PDF. When a co-author crossed out, inserted or replaced words, **Approve** makes that change in your `.tex` file. ⌘Z takes it back. For all other comments, **Approve** and **Reject** record your decision.
 **Export > Comment report** lists every comment with names, dates and decisions.
@@ -120,7 +120,7 @@ Every citation leads to its paper, by DOI or through Google Scholar. You do not 
 3. **DOI** opens the paper at its publisher. The button is there when the `.bib` file has a DOI.
 4. **Show in .bib** goes to the entry.
 
-**The abstract** shows on the card too, on a Mac since 0.9.4. It comes from your `.bib` file, or from Europe PMC, OpenAlex, Crossref, arXiv or Semantic Scholar. Not every paper has one there. A paper without a DOI is matched by its title and first author, and a small warning asks you to check it on Google Scholar.
+**The abstract** shows on the card too. It comes from your `.bib` file, or from Europe PMC, OpenAlex, Crossref, arXiv or Semantic Scholar. Not every paper has one there. A paper without a DOI is matched by its title and first author, and a small warning asks you to check it on Google Scholar.
 
 Click **Open the guide** in the app to try it with these classics:
 
@@ -162,7 +162,7 @@ Version 0.8.0 and older could write wrong units, such as 10 m for 10 µm, and le
 
 1. **The number of errors** in the last build. Click to show or hide the list.
 2. **One error.** Click it to go to its line.
-3. **Repair the errors** looks for ways to correct them, and TeX tests each one. You see every line before and after, and nothing changes until you agree. You can undo it. On a Mac since 0.9.6.
+3. **Repair the errors** looks for ways to correct them, and TeX tests each one. You see every line before and after, and nothing changes until you agree. You can undo it.
 4. **Check** finds source that Tectonic cannot build, and fixes the simple cases. You can undo it.
 
 ## Built-in terminal for native AI assistants
@@ -174,7 +174,7 @@ Version 0.8.0 and older could write wrong units, such as 10 m for 10 µm, and le
 3. **Your own shell**, in the folder of your paper. Start Claude Code, Codex or any other assistant that you have installed.
 4. **Revise selection** gives the assistant the place of the text that you selected. You see the request before it goes out.
 
-This is the terminal on a Mac since 0.9.6. On Windows, 0.9.3 has it below the editor, and you choose the program from a list.
+On Windows, the shell is PowerShell.
 
 Keep your paper in git, so that you can look at each change and take it back.
 
@@ -184,7 +184,7 @@ Keep your paper in git, so that you can look at each change and take it back.
 |---|---|---|
 | ⌘O | Ctrl+O | Open a project |
 | ⌘Enter | Ctrl+Enter | Save and build |
-| ⌘S | Ctrl+S | Save. In 0.9.3 for Windows it also builds |
+| ⌘S | Ctrl+S | Save |
 | ⌘E | Ctrl+E | Switch between Source and Visual |
 | ⌘J | Ctrl+J | Show this line in the PDF |
 | ⌘B, ⌘I, ⌘/ | Ctrl+B, Ctrl+I, Ctrl+/ | Bold, italic, comment |
