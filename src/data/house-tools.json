@@ -16,7 +16,7 @@
       },
       {
         "system": "Windows",
-        "file": "/downloads/TexFarm_0.9.3_x64-setup.exe",
+        "file": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.3/TexFarm_0.9.3_x64-setup.exe",
         "size": "17 MB",
         "needs": "Windows 10 or 11, 64-bit"
       }

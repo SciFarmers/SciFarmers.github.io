@@ -5,13 +5,14 @@ import membersJson from './members.json';
 import papersJson from './papers.json';
 import houseToolsJson from './house-tools.json';
 import scientificToolsJson from './scientific-tools.json';
+import downloadsJson from './downloads.json';
 
 // Headings on the page, in this order. Add a new research field here first.
 export const fields = ['Genomics', 'Energy economics'] as const;
 
 const url = z.string().regex(/^https:\/\/\S+$/, 'must be a link that starts with https://');
 const text = z.string().trim().min(1);
-const file = z.string().refine((path) => path.startsWith('/') && existsSync(`public${path}`), 'must be a file in public/');
+const file = z.string().refine((path) => path.startsWith('https://github.com/SciFarmers/') || (path.startsWith('/') && existsSync(`public${path}`)), 'must be a file of a release on GitHub or in public/');
 
 function check<T extends z.ZodType>(file: string, schema: T, data: unknown): z.infer<T> {
   const result = schema.safeParse(data);
@@ -70,3 +71,10 @@ export const houseTools = check(
   ),
   houseToolsJson,
 );
+
+/** How often TexFarm was downloaded, with the updates. scripts/count-downloads.mjs writes the file once a day. */
+const files: { system: string; count: number }[] = Object.values(downloadsJson.files);
+export const downloads = {
+  since: downloadsJson.since,
+  on: (system: string) => files.filter((f) => f.system === system).reduce((n, f) => n + f.count, 0),
+};

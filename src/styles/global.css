@@ -122,6 +122,9 @@ mark {
 .page { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3rem, 8vw, 6rem); }
 .page-body { margin-top: 2.5rem; }
 .crumb { margin-bottom: 1rem; font-size: 0.9375rem; }
+.doc-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; }
+.count { margin: 0 0 1rem; font-size: 0.8125rem; opacity: 0.8; }
+.count span { margin-left: 0.6rem; white-space: nowrap; }
 .house { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 6vw, 4rem); padding-top: 2.5rem; border-top: 1px solid var(--line); }
 .with-toc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3.2fr); gap: 2rem 3rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
 .toc { display: block; position: sticky; top: 1.5rem; align-self: start; font-size: 0.9375rem; }

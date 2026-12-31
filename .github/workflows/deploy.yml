@@ -2,6 +2,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 4 * * *" # once a day, for the number of downloads
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,12 +15,25 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # keeps the number of downloads in src/data/downloads.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - name: Count the downloads
+        continue-on-error: true # the website goes out without a new number too
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/count-downloads.mjs
+          git diff --quiet src/data/downloads.json && exit 0
+          git config user.name "SciFarmers team"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Downloads of today" src/data/downloads.json
+          git push -q
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

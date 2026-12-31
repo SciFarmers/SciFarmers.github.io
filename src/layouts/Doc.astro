@@ -1,7 +1,7 @@
 ---
 // The documents of one house tool: the Markdown page gives the text, house-tools.json gives the download.
 import Download from '../components/Download.astro';
-import { houseTools } from '../data';
+import { downloads, houseTools } from '../data';
 import Base from './Base.astro';
 
 const { frontmatter, headings } = Astro.props;
@@ -14,7 +14,12 @@ if (!tool) throw new Error(`${frontmatter.tool} is not in src/data/house-tools.j
 
 <Base title={`${tool.name} - ${tool.summary}`} description={tool.description}>
   <main id="main" class="wrap page mint">
-    <p class="crumb"><a href="/tools/">House tools</a></p>
+    <div class="doc-top">
+      <p class="crumb"><a href="/tools/">House tools</a></p>
+      <p class="count" title={`Installers and updates since ${new Date(downloads.since).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}. One person can have more than one.`}>
+        Downloads {tool.downloads.map((d) => <span>{d.system} <b>{downloads.on(d.system).toLocaleString('en')}</b></span>)}
+      </p>
+    </div>
     {mark ? <h1 class="mark" set:html={mark} /> : <h1>{tool.name}</h1>}
     <p class="lead">{tool.summary}. {tool.description}</p>
     <Download tool={tool} />
