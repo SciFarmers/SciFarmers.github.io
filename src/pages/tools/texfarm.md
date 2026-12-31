@@ -10,6 +10,9 @@ tool: TexFarm
 - **Work with anybody.** Send one PDF. Your co-authors answer in their own PDF reader, and TexFarm reads their comments back.
 - **Approve with one click.** When a co-author crossed out, inserted or replaced words, TexFarm changes your text. When it is not sure of the place, it leaves the text alone and takes you there.
 - **A report of all comments,** with names, dates and decisions.
+- **Repair a broken paper.** Click **Repair the errors** after a build with errors. TeX itself tests every idea, and you see the list before anything changes. On a Mac since 0.9.6.
+- **Keep versions by name,** such as “First submission”, and see what changed since any of them. On a Mac since 0.9.6.
+- **A built-in terminal for native AI assistants.** Drag it to the place that you like. On a Mac since 0.9.6.
 - **Read the abstract at once.** Click a citation, and the card shows the abstract of the paper. On a Mac since 0.9.4.
 - **Check a reference without leaving your place.** Click it, in the text or in the PDF, and see the section, figure, table or equation. On a Mac since 0.9.4.
 - **Write without code.** In Visual you type into bold words, headings and table cells as they look.
@@ -88,9 +91,11 @@ Long lines always fit the pane, also when the file has hard line breaks. The fil
 ![Review: new text in blue in the editor and in the PDF, and a button to comment on the selected words](../../assets/texfarm/review.png)
 
 1. **Writing or Review.** Review shows changes and comments. Writing is the paper alone.
-2. **Track changes** keeps the version of now, or compares with an older folder. New text is blue, and removed text is red with a line through it. Your `.tex` files stay clean.
+2. **Review asks which version to compare with:** the one of now, an older one from the list, or an older folder. New text is blue, and removed text is red with a line through it. Your `.tex` files stay clean.
 3. **Comment.** Select words in the text or in the PDF, and write what you think.
 4. **Export** makes one PDF with the changes and comments for your co-authors. Every PDF reader shows the comments.
+
+**Versions.** Give a version a name when you keep it, such as “Sent to co-authors”. It stays in the list until you delete it, also after **Stop**. The pencil beside a version renames or deletes it. A deleted version goes to the trash of your computer. On a Mac since 0.9.6.
 
 **Import**, over the PDF, reads the comments that your co-authors wrote into that PDF. When a co-author crossed out, inserted or replaced words, **Approve** makes that change in your `.tex` file. ⌘Z takes it back. For all other comments, **Approve** and **Reject** record your decision.
 **Export > Comment report** lists every comment with names, dates and decisions.
@@ -157,16 +162,19 @@ Version 0.8.0 and older could write wrong units, such as 10 m for 10 µm, and le
 
 1. **The number of errors** in the last build. Click to show or hide the list.
 2. **One error.** Click it to go to its line.
-3. **Check** finds source that Tectonic cannot build, and fixes the simple cases. You can undo it.
+3. **Repair the errors** looks for ways to correct them, and TeX tests each one. You see every line before and after, and nothing changes until you agree. You can undo it. On a Mac since 0.9.6.
+4. **Check** finds source that Tectonic cannot build, and fixes the simple cases. You can undo it.
 
-## AI assistant
+## Built-in terminal for native AI assistants
 
-![The assistant below the editor](../../assets/texfarm/assistant.png)
+![The terminal below the PDF](../../assets/texfarm/assistant.png)
 
 1. **Show or hide it**, or press ⌘K (Windows: Ctrl+K).
-2. **Choose the program** that you use, such as Claude Code, Codex or Gemini CLI. Install it and sign in to it first.
-3. **Start** runs it in the folder of your paper.
-4. **Revise selection** sends it the place of the text that you selected. You see the request before it goes out.
+2. **Drag this bar** to move the terminal: below the text, below the PDF, below both, to the left, to the right, or in place of the PDF.
+3. **Your own shell**, in the folder of your paper. Start Claude Code, Codex or any other assistant that you have installed.
+4. **Revise selection** gives the assistant the place of the text that you selected. You see the request before it goes out.
+
+This is the terminal on a Mac since 0.9.6. On Windows, 0.9.3 has it below the editor, and you choose the program from a list.
 
 Keep your paper in git, so that you can look at each change and take it back.
 
@@ -182,7 +190,7 @@ Keep your paper in git, so that you can look at each change and take it back.
 | ⌘B, ⌘I, ⌘/ | Ctrl+B, Ctrl+I, Ctrl+/ | Bold, italic, comment |
 | ⌘F | Ctrl+F | Find in the PDF or in the source, wherever the mouse is |
 | ⌘W, ⌃Tab | Ctrl+W, Ctrl+Tab | Close the tab, go to the next tab |
-| ⌘K | Ctrl+K | Show or hide the AI assistant |
+| ⌘K | Ctrl+K | Show or hide the terminal |
 | ⌘+, ⌘-, ⌘0 | Ctrl++, Ctrl+-, Ctrl+0 | Make the app larger, smaller or normal |
 | ⌥⌘Q | Ctrl+Alt+Q | Hard-wrap the paragraph in the file |
 
@@ -226,7 +234,7 @@ TexFarm stands on the work of others. Thank you to everyone who writes and maint
 | [CodeMirror](https://codemirror.net) | The text editor | MIT |
 | [PDF.js](https://mozilla.github.io/pdf.js/) | Shows the PDF | Apache-2.0 |
 | [KaTeX](https://katex.org) | Draws math in Visual mode | MIT |
-| [xterm.js](https://xtermjs.org) and [portable-pty](https://github.com/wezterm/wezterm) | The terminal of the assistant | MIT |
+| [xterm.js](https://xtermjs.org) and [portable-pty](https://github.com/wezterm/wezterm) | The terminal | MIT |
 | [fflate](https://github.com/101arrowz/fflate) | Reads and writes Word files | MIT |
 | [Tectonic](https://github.com/tectonic-typesetting/tectonic) | Makes the PDF | MIT, with parts under other open-source licences |
 | [Pandoc](https://github.com/jgm/pandoc) | Makes the Word file | GPL-2.0 or later |

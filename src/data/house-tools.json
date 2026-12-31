@@ -2,15 +2,15 @@
   {
     "name": "TexFarm",
     "summary": "A smart LaTeX editor for papers, on your own computer",
-    "description": "Write on the left and see the PDF on the right. Click a citation to look up its paper, track changes and comment with your co-authors, ask your own AI assistant to revise a passage, and export to PDF or Word. Built for macOS and Windows.",
+    "description": "Write on the left and see the PDF on the right. Click a citation to look up its paper, track changes and comment with your co-authors, run your own AI assistant in the built-in terminal, and export to PDF or Word. Built for macOS and Windows.",
     "page": "/tools/texfarm/",
     "source": "https://github.com/SciFarmers/TexFarm",
-    "version": "0.9.4",
+    "version": "0.9.6",
     "needs": "Free for noncommercial use.",
     "downloads": [
       {
         "system": "Mac",
-        "file": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.4/TexFarm_0.9.4_aarch64.dmg",
+        "file": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.6/TexFarm_0.9.6_aarch64.dmg",
         "size": "19 MB",
         "needs": "Apple silicon, macOS 13.3 or later"
       },

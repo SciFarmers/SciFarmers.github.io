@@ -1,5 +1,5 @@
 ---
-import type { houseTools } from '../data';
+import { downloads, type houseTools } from '../data';
 interface Props {
   tool: (typeof houseTools)[number];
   docs?: boolean;
@@ -10,6 +10,8 @@ const older = (file: string) => {
   const version = /_(\d+\.\d+\.\d+)_/.exec(file)?.[1];
   return version && version !== tool.version ? `version ${version}, ` : '';
 };
+const since = new Date(downloads.since).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const total = tool.downloads.reduce((n, d) => n + downloads.on(d.system), 0);
 ---
 
 <div>
@@ -18,6 +20,9 @@ const older = (file: string) => {
     {docs && <a class="button secondary" href={tool.page}>Read the documents</a>}
     <a class="button secondary" href={tool.source}>Source code{tool.sourceVersion && ` of ${tool.sourceVersion}`}</a>
   </div>
+  <p class="meta" title={`Installers and updates since ${since}. One person can have more than one.`}>
+    <b>{total.toLocaleString('en')} {total === 1 ? 'download' : 'downloads'}</b>: {tool.downloads.map((d) => `${d.system} ${downloads.on(d.system).toLocaleString('en')}`).join(', ')}
+  </p>
   <p class="meta">Version {tool.version}. {tool.needs}</p>
   {tool.downloads.map((d) => <p class="meta">{d.system}: {older(d.file)}{d.needs}, {d.size}</p>)}
   <p class="meta">Your computer blocks the app the first time? That is normal. <a href={`${tool.page}#install`}>See how to open it</a></p>

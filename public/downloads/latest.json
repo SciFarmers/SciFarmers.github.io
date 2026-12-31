@@ -1,9 +1,9 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.6",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.4/TexFarm_0.9.4_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5Um1NWnJqcVE4bDRwU2hycEp6VXhzWVNQYnE2akV3UmdSWnZ0UlZKakN2WUl4U1pSeGJ3R2Q5VmdxM0dHRW04d25rTGxZdHhrcytEODM5UmhuNlhVSGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwODIxCWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjQKaGZ1ZFduRjNGZlBXTFY0SFg2bGZXV1N0ZmMwRFVtdTUydmNZWlkrMjlFSVFsTnQ2cExPeHB1YWpmL2JSTzllOENYejR0UzRSdndlbGFUeXJKVC9XQkE9PQo="
+      "url": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.6/TexFarm_0.9.6_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5Um5hVjltS1UyRjNabHBkUHEvNHVFVXVwMnRUYWVLeHRNU0tYVW84Rm5zNldSaEc2Q3YwVDY4MFJYZ2ZhMW5tditJZXozQkFVcWtPS012dVAyTVdnVkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI4MDI2CWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjYKMm1yT1pRbHM3b0dLdStVWmM2aEx2S3M5U2UwM0RIVTVmTWdKQm9YQ3hTbHlWZzMwVGN4cU9EM0JocHYwM2Uxc2hsbDlaRVFvNitpb0Fqd0h2YjN0Qnc9PQo="
     }
   }
 }
