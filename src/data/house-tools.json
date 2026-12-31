@@ -10,7 +10,7 @@
     "downloads": [
       {
         "system": "Mac",
-        "file": "/downloads/TexFarm_0.9.4_aarch64.dmg",
+        "file": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.4/TexFarm_0.9.4_aarch64.dmg",
         "size": "19 MB",
         "needs": "Apple silicon, macOS 13.3 or later"
       },
