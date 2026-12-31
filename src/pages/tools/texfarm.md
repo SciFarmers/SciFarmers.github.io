@@ -75,7 +75,7 @@ The pictures show a Mac. The app looks the same on Windows.
 1. **Files** of your project. Text, images, PDFs, and `.csv` or `.tsv` tables open in tabs.
 2. **Source or Visual.** Visual shows headings, figures, tables and math as they look, and you edit them that way. Stay on **Visual** with the mouse for the tick **Show code**.
 3. **Format.** Headings, bold, math, citations, search and text alignment. The alignment changes only the view.
-4. **Build PDF**, or press ⌘S (Windows: Ctrl+S). The app saves by itself.
+4. **Build PDF**, or press ⌘Enter (Windows: Ctrl+Enter). The app saves by itself.
 5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J (Windows: Ctrl+J) to go the other way. ⌘F (Windows: Ctrl+F) searches here when the mouse is over it.
 6. **The two arrows** match the sides. → brings the PDF to the place in the source, and ← brings the source to the place in the PDF.
 7. **Font** offers 20 fonts for the text that you write. Source and Visual keep a font each.
@@ -115,7 +115,7 @@ Every citation leads to its paper, by DOI or through Google Scholar. You do not 
 3. **DOI** opens the paper at its publisher. The button is there when the `.bib` file has a DOI.
 4. **Show in .bib** goes to the entry.
 
-**The abstract** shows on the card too, on a Mac since 0.9.4. It comes from your `.bib` file, or from Europe PMC and OpenAlex when the paper has a DOI. Not every paper has one there.
+**The abstract** shows on the card too, on a Mac since 0.9.4. It comes from your `.bib` file, or from Europe PMC, OpenAlex or Crossref. Not every paper has one there. A paper without a DOI is matched by its title and first author, and a small warning asks you to check it on Google Scholar.
 
 Click **Open the guide** in the app to try it with these classics:
 
@@ -175,7 +175,8 @@ Keep your paper in git, so that you can look at each change and take it back.
 | Mac | Windows | Action |
 |---|---|---|
 | ⌘O | Ctrl+O | Open a project |
-| ⌘S or ⌘Enter | Ctrl+S or Ctrl+Enter | Save and build |
+| ⌘Enter | Ctrl+Enter | Save and build |
+| ⌘S | Ctrl+S | Save. In 0.9.3 for Windows it also builds |
 | ⌘E | Ctrl+E | Switch between Source and Visual |
 | ⌘J | Ctrl+J | Show this line in the PDF |
 | ⌘B, ⌘I, ⌘/ | Ctrl+B, Ctrl+I, Ctrl+/ | Bold, italic, comment |
@@ -206,7 +207,7 @@ Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with
 - It asks before it overwrites a change that another program made.
 - The app asks scifarmers.org once a day if there is a new version.
 - Tectonic downloads LaTeX packages when a paper needs them. The app gets Biber when a paper needs it.
-- When you click a citation without an abstract in your `.bib` file, the app sends its DOI to Europe PMC and OpenAlex, and nothing else. The tick **Abstracts from the web** on the card turns this off.
+- When you click a citation without an abstract in your `.bib` file, the app sends the DOI, title and first author of that paper to Europe PMC, OpenAlex or Crossref, and nothing else. The tick **Abstract** on the card turns this off.
 - Google Scholar gets the title and first author of a paper, and only when you click it.
 - An AI assistant sends text to its own provider. The app never sees your keys.
 
