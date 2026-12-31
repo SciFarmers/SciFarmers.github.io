@@ -207,7 +207,7 @@ Line and page breaks can differ a little from pdfLaTeX. Check the final PDF with
 - It asks before it overwrites a change that another program made.
 - The app asks scifarmers.org once a day if there is a new version.
 - Tectonic downloads LaTeX packages when a paper needs them. The app gets Biber when a paper needs it.
-- For cited papers without an abstract in your `.bib` file, the app sends the DOI, title and first author to Europe PMC, OpenAlex, Crossref, arXiv or Semantic Scholar, and nothing else. It does this after the first build, so that a click shows the abstract at once. The tick **Abstract** on the card turns this off.
+- For papers without an abstract in your `.bib` files, the app sends the DOI, title and first author to Europe PMC, OpenAlex, Crossref, arXiv or Semantic Scholar, and nothing else. It does this once when you open a project, so that a click shows the abstract at once. The tick **Abstract** on the card turns this off.
 - Google Scholar gets the title and first author of a paper, and only when you click it.
 - An AI assistant sends text to its own provider. The app never sees your keys.
 
