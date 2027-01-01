@@ -74,7 +74,7 @@
     "979078981": {
       "system": "Mac",
       "name": "TexFarm_0.9.7_aarch64.app.tar.gz",
-      "count": 0
+      "count": 2
     },
     "979078994": {
       "system": "Windows",
@@ -84,7 +84,7 @@
     "979079009": {
       "system": "Mac",
       "name": "TexFarm_0.9.7_aarch64.dmg",
-      "count": 0
+      "count": 1
     }
   }
 }
