@@ -1,13 +1,13 @@
 {
-  "version": "0.9.7",
+  "version": "0.9.8",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.7/TexFarm_0.9.7_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5Um1QNHB0Q1pGbW9EbzIwYkxvZG4zemFaZGk2V2piUFg4Yys3eUl5NDR1VkF5cVdCU2V1VFVYRlBoS1RaUjM1UE5LSUwzZTJWNVd0dDUvQThvY1lLeVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMzNjg2CWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjcKdTJPaXVUd0xrOWZoamZKUXViMEM5OFhFRFIvZ0oybmo4MTlseDEyRTgrcGRtRGJrcGNZR0o4YlBqQWFYT3NjdXpkOFRKUVdhZThGdm94Qnhqd0Q3RFE9PQo="
+      "url": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.8/TexFarm_0.9.8_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UnNxUGxpM3dzSnZIa0NNNit4ajJRTlZKa09OY2xsMjdBajRFK1JFc2lrcDNHMkVNdURyZmRxQ0VVT0w1SUlpQ0tlanA0TVptU05WNTB0OVJZSkZRM0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkzNTgyCWZpbGU6VGV4RmFybS5hcHAudGFyLmd6CXZlcnNpb246MC45LjgKNVE1QmZLOGNST3RrYnM1bm1YbUZBcllOZ1VHdnNqMXFZVzRKWjZYN1FvcEpGdm1XSHpFQjJhUnhlSk5ZeFdOd1pWS09PSG1vOC9XcTRyQUpLaHV3QVE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.7/TexFarm_0.9.7_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UnBMcGJ4ODF3eGVlS2syZzRGa2crU0N4eWJNYSszL01EZjhMSklWSDFRdTRJWnF3aG96c2NObUZXT3FKU3BQL3dENERGRXFTLzM1d1FoTCtKeGtqRHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM0ODIyCWZpbGU6VGV4RmFybV8wLjkuN194NjQtc2V0dXAuZXhlCkdEVzhueWlKT2dPUXQwTjZZMFVsamZ3MDdRVTBpOC8rNkZmK1c4SmJTN1lBZnh0YnczYndmMzNQWFpZcG5iNThxRVpkVlluUlpySTAxRDJNN0Z0cEFnPT0K"
+      "url": "https://github.com/SciFarmers/SciFarmers.github.io/releases/download/texfarm-0.9.8/TexFarm_0.9.8_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmxnZGRkemk5UmxYVTVPY1hzT0k4NzAyTzBENGIzTkJQaHJlNzRPS2ViQ1FKdS8zc3h0QUd1NTdxek43c2lFL0VQWkN6NDFuY3dmRUgrcG4xSFZPSERBYlhtbU5aMWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk0Nzc4CWZpbGU6VGV4RmFybV8wLjkuOF94NjQtc2V0dXAuZXhlCnUrYzErenhoNUNHY2V4WWZOOUtYSUc4Z3lpSFZRb3dZby9KQTBjd20xcjJEL0tuMyticW83ZmhKMkJGNzRWbkhaZCthQVN5MVhMZFhiMm5YSmg0d0RnPT0K"
     }
   }
 }

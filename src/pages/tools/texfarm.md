@@ -77,8 +77,8 @@ The pictures show a Mac. The app looks the same on Windows.
 
 1. **Files** of your project. Text, images, PDFs, and `.csv` or `.tsv` tables open in tabs.
 2. **Source or Visual.** Visual shows headings, figures, tables and math as they look, and you edit them that way. Stay on **Visual** with the mouse for the tick **Show code**.
-3. **Format.** Headings, bold, math, citations, search and text alignment. The alignment changes only the view.
-4. **Build PDF**, or press ⌘Enter (Windows: Ctrl+Enter). The app saves by itself.
+3. **Format.** Headings, bold, math, citations, search and text alignment. **A−** and **A+** change the size of the text here. Alignment and size change only the view.
+4. **Build PDF**, or press ⌘Enter (Windows: Ctrl+Enter). The app saves by itself. The name beside it is the document that it builds. Click the name to choose another one, or to build after every save.
 5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J (Windows: Ctrl+J) to go the other way. ⌘F (Windows: Ctrl+F) searches here when the mouse is over it.
 6. **The two arrows** match the sides. → brings the PDF to the place in the source, and ← brings the source to the place in the PDF.
 7. **Font** offers 20 fonts for the text that you write. Source and Visual keep a font each.
@@ -160,10 +160,10 @@ Version 0.8.0 and older could write wrong units, such as 10 m for 10 µm, and le
 
 ![The list of errors after a build](../../assets/texfarm/errors.png)
 
-1. **The number of errors** in the last build. Click to show or hide the list.
+1. **The number of errors** in the last build. The list opens by itself, and a click here hides or shows it. Warnings stand here too.
 2. **One error.** Click it to go to its line.
 3. **Repair the errors** looks for ways to correct them, and TeX tests each one. You see every line before and after, and nothing changes until you agree. You can undo it.
-4. **Check** finds source that Tectonic cannot build, and fixes the simple cases. You can undo it.
+4. **Source that Tectonic cannot build** is found when you open a project, and the app offers to fix the simple cases. You can undo it. This menu checks it again.
 
 ## Built-in terminal for native AI assistants
 
@@ -196,7 +196,7 @@ Keep your paper in git, so that you can look at each change and take it back.
 
 ## A paper that does not build
 
-Tectonic builds most papers without a change. Click **Check** to see what stops yours.
+Tectonic builds most papers without a change. When you open a project, the app shows what stops yours. To check again, use the menu **Tectonic** in the top bar.
 
 | Problem | What to do |
 |---|---|
