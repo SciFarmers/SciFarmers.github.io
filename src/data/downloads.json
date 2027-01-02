@@ -115,6 +115,21 @@
       "system": "Mac",
       "name": "TexFarm_0.9.8_aarch64.app.tar.gz",
       "count": 1
+    },
+    "990266280": {
+      "system": "Mac",
+      "name": "TexFarm_0.9.9_aarch64.dmg",
+      "count": 0
+    },
+    "990266281": {
+      "system": "Windows",
+      "name": "TexFarm_0.9.9_x64-setup.exe",
+      "count": 0
+    },
+    "990266289": {
+      "system": "Mac",
+      "name": "TexFarm_0.9.9_aarch64.app.tar.gz",
+      "count": 0
     }
   }
 }
