@@ -76,8 +76,8 @@ The pictures show a Mac. The app looks the same on Windows.
 ![The editor, with the files on the left and the PDF on the right](../../assets/texfarm/write.png)
 
 1. **Files** of your project. Text, images, PDFs, and `.csv` or `.tsv` tables open in tabs.
-2. **Source or Visual.** Visual shows headings, figures, tables and math as they look, and you edit them that way. Stay on **Visual** with the mouse for the tick **Show code**.
-3. **Format.** Headings, bold, math, citations, search and text alignment. **A−** and **A+** change the size of the text here. Alignment and size change only the view.
+2. **Source or Visual.** Visual shows headings, figures, tables and math as they look, and you edit them that way. Stay on **Visual** with the mouse for the ticks **Show code** and **Flow text**.
+3. **Format.** Headings, bold, math, citations, search and text alignment. **A−** and **A+** change the size of the text here. In Visual, drag the two green handles under the buttons to set the empty space beside the text. All of this changes only the view.
 4. **Build PDF**, or press ⌘Enter (Windows: Ctrl+Enter). The app saves by itself. The name beside it is the document that it builds. Click the name to choose another one, or to build after every save.
 5. **The PDF.** Double-click a place in it to jump to its source. Press ⌘J (Windows: Ctrl+J) to go the other way. ⌘F (Windows: Ctrl+F) searches here when the mouse is over it.
 6. **The two arrows** match the sides. → brings the PDF to the place in the source, and ← brings the source to the place in the PDF.
